@@ -1,0 +1,8 @@
+# Configuração usada pelo Supabase CLI (supabase functions deploy)
+[functions.manage-users]
+# A função valida o usuário e o papel de admin no próprio código.
+verify_jwt = false
+
+[functions.social-meta]
+# Confere sozinha o usuário (ou o segredo do agendador, enviado pelo pg_cron).
+verify_jwt = false
