@@ -24,19 +24,25 @@ export default async function handler(req: Req, res: Res) {
   const bytes = Buffer.isBuffer(body) ? body : typeof body === 'string' ? Buffer.from(body, 'binary') : null
   if (!bytes || bytes.length < 100) return msg(res, 400, 'Arquivo .docx ausente.')
 
-  const form = new FormData()
-  form.append('files', new Blob([new Uint8Array(bytes)]), 'documento.docx')
   const headers: Record<string, string> = {}
   if (process.env.GOTENBERG_USER) {
     headers.Authorization = 'Basic ' + Buffer.from(`${process.env.GOTENBERG_USER}:${process.env.GOTENBERG_PASSWORD ?? ''}`).toString('base64')
   }
-  let r: Response
-  try {
-    r = await fetch(`${gotenberg}/forms/libreoffice/convert`, { method: 'POST', body: form, headers })
-  } catch {
-    return msg(res, 502, 'Não consegui falar com o conversor de PDF.')
+  // O plano gratuito da Render "dorme": enquanto acorda ele responde 502/503/504, então tentamos de novo.
+  let r: Response | null = null
+  for (let i = 0; i < 6; i++) {
+    try {
+      const f = new FormData()
+      f.append('files', new Blob([new Uint8Array(bytes)]), 'documento.docx')
+      r = await fetch(`${gotenberg}/forms/libreoffice/convert`, { method: 'POST', body: f, headers, signal: AbortSignal.timeout(45_000) })
+    } catch {
+      r = null
+    }
+    if (r && ![502, 503, 504].includes(r.status)) break
+    if (i < 5) await new Promise((ok) => setTimeout(ok, 6_000))
   }
-  if (!r.ok) return msg(res, 502, `O conversor de PDF respondeu ${r.status}.`)
+  if (!r) return msg(res, 502, 'Não consegui falar com o conversor de PDF.')
+  if (!r.ok) return msg(res, 502, `O conversor de PDF respondeu ${r.status}. Se continuar, veja os logs do serviço na Render (pode ser falta de memória).`)
   res.setHeader('Content-Type', 'application/pdf')
   res.status(200).send(Buffer.from(await r.arrayBuffer()))
 }
