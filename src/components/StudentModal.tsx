@@ -4,6 +4,7 @@ import { Download } from 'lucide-react'
 import { useAuth } from '../contexts/AuthContext'
 import { downloadBlob, fieldLabel, isLongField } from '../lib/diploma'
 import { buildDocument, editableFields } from '../lib/engine'
+import { docxToPdf, toPdfName } from '../lib/pdf'
 import { fetchEvents, recordEmission, saveData, saveNotes, setModel, setStatus } from '../lib/students'
 import { useModels } from '../lib/useModels'
 import { fmtDate } from '../lib/format'
@@ -42,7 +43,8 @@ export function StudentModal({ student, onClose }: { student: Student | null; on
   const emit = useMutation({
     mutationFn: async () => {
       if (!student || !cfg) return
-      const f = await buildDocument(cfg, form)
+      const d = await buildDocument(cfg, form)
+      const f = { blob: await docxToPdf(d.blob), fileName: toPdfName(d.fileName) }
       await recordEmission({ ...student, data: form, model }, f.fileName)
       downloadBlob(f.blob, f.fileName)
     },

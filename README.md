@@ -20,3 +20,13 @@ Crie `public/modelos/<id>/modelo.docx` (campos `{{CAMPO}}` ou MERGEFIELD) e `con
 
 ## Próximas etapas
 Leitura direta do SGU, envio ao Drive e e-mail, cadastro dos 27 cursos técnicos da Unicorp.
+
+## Emissão em PDF
+
+Os documentos são preenchidos no navegador (.docx) e convertidos para PDF por `api/pdf.ts`, que usa um servidor
+[Gotenberg](https://gotenberg.dev) (LibreOffice) — o PDF sai idêntico ao Word. Variáveis na Vercel:
+
+- `GOTENBERG_URL` — endereço do Gotenberg (ex.: `https://meu-gotenberg.onrender.com`)
+- `GOTENBERG_USER` / `GOTENBERG_PASSWORD` — opcionais, se o Gotenberg tiver login básico
+
+A função só aceita usuários logados (valida o token do Supabase).

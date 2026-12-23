@@ -4,6 +4,7 @@ import { ArrowRight, Download, Search, Trash2 } from 'lucide-react'
 import { useAuth } from '../contexts/AuthContext'
 import { buildZip, downloadBlob } from '../lib/diploma'
 import { buildDocument, missingFor } from '../lib/engine'
+import { docxToPdf, toPdfName } from '../lib/pdf'
 import { deleteStudents, fetchStudents, recordEmission, setModel, setStatus } from '../lib/students'
 import { useModels } from '../lib/useModels'
 import { STATUSES, STATUS_HINT, STATUS_LABEL, type DocStatus, type Student } from '../lib/types'
@@ -56,7 +57,8 @@ export function Board() {
       for (const s of list) {
         const cfg = byId.get(s.model)
         if (!cfg) throw new Error(`Modelo não encontrado para ${s.name}.`)
-        const f = await buildDocument(cfg, s.data)
+        const d = await buildDocument(cfg, s.data)
+        const f = { blob: await docxToPdf(d.blob), fileName: toPdfName(d.fileName) }
         files.push(f)
         await recordEmission(s, f.fileName)
       }

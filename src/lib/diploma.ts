@@ -92,7 +92,7 @@ export async function buildZip(items: { fileName: string; blob: Blob }[]): Promi
   for (const it of items) {
     const n = (used.get(it.fileName) ?? 0) + 1
     used.set(it.fileName, n)
-    zip.file(n === 1 ? it.fileName : it.fileName.replace(/\.docx$/, ` (${n}).docx`), it.blob)
+    zip.file(n === 1 ? it.fileName : it.fileName.replace(/\.(docx|pdf)$/, ` (${n}).$1`), it.blob)
   }
   return zip.generateAsync({ type: 'blob', compression: 'STORE' })
 }
