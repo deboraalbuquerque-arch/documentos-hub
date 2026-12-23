@@ -11,7 +11,7 @@ function Shell({ children }: { children: ReactNode }) {
           <img src="/brand/grupo-vertical-laranja.svg" alt="Grupo UNICORP" className="mx-auto mb-4 h-28 w-auto dark:hidden" />
           <img src="/brand/grupo-vertical-branca.svg" alt="Grupo UNICORP" className="mx-auto mb-4 hidden h-28 w-auto dark:block" />
           <h1 className="text-xl font-semibold">Documentos Hub</h1>
-          <p className="text-sm text-slate-500">Centro de comando do marketing do Grupo UNICORP</p>
+          <p className="text-sm text-slate-500">Emissão de documentos acadêmicos do Grupo UNICORP</p>
         </div>
         <Card>{children}</Card>
       </div>
