@@ -2,23 +2,25 @@ import { useEffect, useState } from 'react'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Download } from 'lucide-react'
 import { useAuth } from '../contexts/AuthContext'
-import { buildDiploma, CORE_FIELDS, downloadBlob, FIELD_LABEL, parseDisciplines, REGISTRO_FIELDS } from '../lib/diploma'
-import { fetchEvents, recordEmission, saveData, saveNotes, setStatus } from '../lib/students'
+import { downloadBlob, fieldLabel, isLongField } from '../lib/diploma'
+import { buildDocument, editableFields } from '../lib/engine'
+import { fetchEvents, recordEmission, saveData, saveNotes, setModel, setStatus } from '../lib/students'
+import { useModels } from '../lib/useModels'
 import { fmtDate } from '../lib/format'
 import { STATUSES, STATUS_LABEL, type DocStatus, type Student, type StudentData } from '../lib/types'
 import { Button, ErrorNote, Field, Input, Modal, Select, Textarea } from './ui'
 
-const SIMPLE = [...CORE_FIELDS.filter(([k]) => !['DISCIPLINAS', 'PERFIL'].includes(k)), ...REGISTRO_FIELDS, ['POLO', 'Polo'] as [string, string]]
-
 export function StudentModal({ student, onClose }: { student: Student | null; onClose: () => void }) {
   const { canEdit } = useAuth()
   const qc = useQueryClient()
+  const { models, byId } = useModels()
   const [form, setForm] = useState<StudentData>({})
   const [notes, setNotes] = useState('')
   const [status, setSt] = useState<DocStatus>('pendente')
+  const [model, setMdl] = useState('')
 
   useEffect(() => {
-    if (student) { setForm(student.data); setNotes(student.notes ?? ''); setSt(student.status) }
+    if (student) { setForm(student.data); setNotes(student.notes ?? ''); setSt(student.status); setMdl(student.model) }
   }, [student])
 
   const { data: events = [] } = useQuery({
@@ -30,40 +32,48 @@ export function StudentModal({ student, onClose }: { student: Student | null; on
       if (!student) return
       await saveData(student.id, form, student)
       if (notes !== (student.notes ?? '')) await saveNotes(student.id, notes)
+      if (model !== student.model) await setModel([student.id], model)
       if (status !== student.status) await setStatus([student.id], status)
     },
     onSuccess: () => { qc.invalidateQueries({ queryKey: ['students'] }); qc.invalidateQueries({ queryKey: ['events'] }); onClose() },
   })
 
+  const cfg = byId.get(model)
   const emit = useMutation({
     mutationFn: async () => {
-      if (!student) return
-      const merged = { ...student, data: form }
-      const f = await buildDiploma(form)
-      await recordEmission(merged, f.fileName)
+      if (!student || !cfg) return
+      const f = await buildDocument(cfg, form)
+      await recordEmission({ ...student, data: form, model }, f.fileName)
       downloadBlob(f.blob, f.fileName)
     },
     onSuccess: () => qc.invalidateQueries({ queryKey: ['emissions'] }),
   })
 
   if (!student) return null
-  const discs = parseDisciplines(form.DISCIPLINAS)
+  const fields = cfg ? editableFields(cfg) : []
   const set = (k: string, v: string) => setForm((p) => ({ ...p, [k]: v }))
+  const keyOf = (f: string) => Object.keys(form).find((k) => k.toLowerCase() === f.toLowerCase()) ?? f
 
   return (
     <Modal open onClose={onClose} title={student.name}>
       <div className="space-y-4">
+        <Field label="Modelo de documento">
+          <Select value={model} disabled={!canEdit} onChange={(e) => setMdl(e.target.value)}>
+            {models.map((m) => <option key={m.id} value={m.id}>{m.nome}</option>)}
+          </Select>
+        </Field>
         <div className="grid gap-3 sm:grid-cols-2">
-          {SIMPLE.map(([k]) => (
-            <Field key={k} label={FIELD_LABEL[k] ?? k}>
-              <Input value={form[k] ?? ''} disabled={!canEdit} onChange={(e) => set(k, e.target.value)} />
+          {fields.filter((f) => !isLongField(f)).map((f) => (
+            <Field key={f} label={fieldLabel(f)}>
+              <Input value={form[keyOf(f)] ?? ''} disabled={!canEdit} onChange={(e) => set(keyOf(f), e.target.value)} />
             </Field>
           ))}
         </div>
-        <Field label="Perfil profissional"><Textarea rows={3} value={form.PERFIL ?? ''} disabled={!canEdit} onChange={(e) => set('PERFIL', e.target.value)} /></Field>
-        <Field label="Disciplinas" hint={`${discs.length} reconhecida(s). Formato: NOME (80 h) - 8,00 | OUTRA (40 h) - 9,00`}>
-          <Textarea rows={4} value={form.DISCIPLINAS ?? ''} disabled={!canEdit} onChange={(e) => set('DISCIPLINAS', e.target.value)} />
-        </Field>
+        {fields.filter(isLongField).map((f) => (
+          <Field key={f} label={fieldLabel(f)} hint={['DISCIPLINAS', 'MODULOS', 'ATIVIDADES'].includes(f) ? 'Um item por linha, ou separados por " | ". Campos de cada item separados por "|".' : undefined}>
+            <Textarea rows={f === 'PERFIL' || f === 'SINTESE' ? 3 : 4} value={form[keyOf(f)] ?? ''} disabled={!canEdit} onChange={(e) => set(keyOf(f), e.target.value)} />
+          </Field>
+        ))}
         <Field label="Etapa">
           <Select value={status} disabled={!canEdit} onChange={(e) => setSt(e.target.value as DocStatus)}>
             {STATUSES.map((s) => <option key={s} value={s}>{STATUS_LABEL[s]}</option>)}
@@ -83,7 +93,7 @@ export function StudentModal({ student, onClose }: { student: Student | null; on
 
         <ErrorNote error={save.error ?? emit.error} />
         <div className="flex justify-between gap-2">
-          <Button variant="secondary" disabled={emit.isPending} onClick={() => emit.mutate()}><Download size={16} /> Baixar diploma</Button>
+          <Button variant="secondary" disabled={emit.isPending || !cfg} onClick={() => emit.mutate()}><Download size={16} /> Baixar documento</Button>
           <div className="flex gap-2">
             <Button variant="ghost" onClick={onClose}>Fechar</Button>
             {canEdit && <Button disabled={save.isPending} onClick={() => save.mutate()}>{save.isPending ? 'Salvando…' : 'Salvar'}</Button>}

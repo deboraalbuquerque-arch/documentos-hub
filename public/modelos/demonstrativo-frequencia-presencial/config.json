@@ -1,0 +1,37 @@
+{
+  "nome": "Demonstrativo de Frequência Presencial (EaD) – CIEP",
+  "campos": [
+    "{{CURSO}}",
+    "{{NOME}}",
+    "{{CPF}}",
+    "{{MATRICULA}}",
+    "{{PERIODO}}",
+    "{{ENDERECO_REALIZACAO}}",
+    "{{CH_TOTAL}}",
+    "{{CH_PRESENCIAL_PREVISTA}}",
+    "{{CH_PRESENCIAL_CUMPRIDA}}",
+    "{{FREQUENCIA_TOTAL}}",
+    "{{DIARIOS}}",
+    "{{LISTAS_PRESENCA}}",
+    "{{PERIODO_CONFERENCIA}}",
+    "{{DATA_EMISSAO_EXTENSO}}"
+  ],
+  "mapping": {},
+  "nomeArquivo": "DEMONSTRATIVO FREQUENCIA - {{NOME}}",
+  "listas": {
+    "MOD": {
+      "coluna": "MODULOS",
+      "campos": [
+        "numero",
+        "ch",
+        "ch_prevista",
+        "ch_cumprida",
+        "frequencia"
+      ]
+    }
+  },
+  "requer": [
+    "MODULOS"
+  ],
+  "exceto": []
+}

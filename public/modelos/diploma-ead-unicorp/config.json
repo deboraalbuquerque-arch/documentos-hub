@@ -1,0 +1,54 @@
+{
+ "nome": "Diploma EaD Unicorp – Técnico (3 páginas)",
+ "preset": "unicorp",
+ "nomeArquivo": "DIPLOMA - {{NOME}}",
+ "requer": [
+  "CURSO",
+  "DISCIPLINAS"
+ ],
+ "exceto": [
+  "ESPECIALIZACAO"
+ ],
+ "deteccao": false,
+ "campos": [
+  "{{EIXO}}",
+  "{{NOME}}",
+  "{{CURSO_TITULO}}",
+  "{{FILIACAO}}",
+  "{{DATA_NASCIMENTO_EXTENSO}}",
+  "{{NATURALIDADE}}",
+  "{{RG}}",
+  "{{CPF}}",
+  "{{DATA_CONCLUSAO_EXTENSO}}",
+  "{{CARGA_HORARIA_TOTAL}}",
+  "{{DATA_EMISSAO_EXTENSO}}",
+  "{{MATRICULA}}",
+  "{{DATA_MATRICULA}}",
+  "{{DATA_CONCLUSAO}}",
+  "{{MEDIA_FINAL}}",
+  "{{SITUACAO}}",
+  "{{ANO_ENSINO_MEDIO}}",
+  "{{ESCOLA_ANTERIOR}}",
+  "{{NUMERO_REGISTRO}}",
+  "{{LIVRO}}",
+  "{{FOLHA}}",
+  "{{DATA_REGISTRO}}",
+  "{{CODIGO_SISTEC}}",
+  "{{PERFIL}}",
+  "{{CBO}}",
+  "{{DATA_NASCIMENTO}}",
+  "{{NACIONALIDADE}}",
+  "{{POLO}}",
+  "{{CODIGO_VERIFICACAO}}"
+ ],
+ "listas": {
+  "DISC": {
+   "coluna": "DISCIPLINAS",
+   "campos": [
+    "nome",
+    "ch",
+    "nota"
+   ]
+  }
+ }
+}

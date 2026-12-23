@@ -1,5 +1,5 @@
 import { supabase } from './supabase'
-import { MODEL_ID } from './diploma'
+import { appliesTo, loadModels } from './engine'
 import type { DocStatus, Emission, Student, StudentData, StudentEvent } from './types'
 
 const PAGE = 1000
@@ -53,10 +53,15 @@ export async function saveNotes(id: string, notes: string) {
   if (error) throw error
 }
 
+export async function setModel(ids: string[], model: string) {
+  const { error } = await supabase.from('doc_students').update({ model }).in('id', ids)
+  if (error) throw error
+}
+
 export async function recordEmission(student: Student, fileName: string) {
   const { data: u } = await supabase.auth.getUser()
   const { error } = await supabase.from('doc_emissions').insert({
-    student_id: student.id, model: MODEL_ID, file_name: fileName, issued_by: u.user?.id ?? null, snapshot: student.data,
+    student_id: student.id, model: student.model, file_name: fileName, issued_by: u.user?.id ?? null, snapshot: student.data,
   })
   if (error) throw error
 }
@@ -69,13 +74,23 @@ export async function deleteStudents(ids: string[]) {
 const norm = (s: string | null | undefined) => (s ?? '').replace(/\s+/g, ' ').trim().toUpperCase()
 const digits = (s: string | null | undefined) => (s ?? '').replace(/\D/g, '')
 
-export const keyOf = (s: { name: string | null; cpf: string | null; course: string | null; matricula: string | null }) =>
-  digits(s.cpf) ? `cpf:${digits(s.cpf)}|${norm(s.course)}` : `nome:${norm(s.name)}|${norm(s.course)}|${norm(s.matricula)}`
+export const keyOf = (s: { name: string | null; cpf: string | null; course: string | null; matricula: string | null; model: string }) =>
+  (digits(s.cpf) ? `cpf:${digits(s.cpf)}|${norm(s.course)}` : `nome:${norm(s.name)}|${norm(s.course)}|${norm(s.matricula)}`) + `|${s.model}`
 
 export interface ImportResult { created: number; updated: number; skipped: number }
 
-export async function importRows(rows: Record<string, string>[]): Promise<ImportResult> {
+const pick = (row: Record<string, string>, ...names: string[]) => {
+  for (const n of names) {
+    const k = Object.keys(row).find((x) => x.trim().toLowerCase() === n.toLowerCase())
+    if (k && row[k]?.trim()) return row[k].trim()
+  }
+  return ''
+}
+
+/** model = id do modelo, ou "auto" para criar um documento por modelo que se aplica a cada linha. */
+export async function importRows(rows: Record<string, string>[], model: string): Promise<ImportResult> {
   const { data: u } = await supabase.auth.getUser()
+  const models = await loadModels()
   const existing = await fetchStudents()
   const byKey = new Map(existing.map((s) => [keyOf(s), s]))
   const res: ImportResult = { created: 0, updated: 0, skipped: 0 }
@@ -83,20 +98,25 @@ export async function importRows(rows: Record<string, string>[]): Promise<Import
   const seen = new Set<string>()
 
   for (const row of rows) {
-    const nome = row.NOME?.trim()
-    if (!nome) { res.skipped++; continue }
-    const rec = { name: nome, cpf: row.CPF?.trim() || null, course: row.CURSO?.trim() || null, matricula: row.MATRICULA?.trim() || null }
-    const k = keyOf(rec)
-    if (seen.has(k)) { res.skipped++; continue }
-    seen.add(k)
     const clean = Object.fromEntries(Object.entries(row).filter(([, v]) => v !== ''))
-    const found = byKey.get(k)
-    if (found) {
-      const { error } = await supabase.from('doc_students').update({ data: { ...found.data, ...clean }, matricula: rec.matricula ?? found.matricula }).eq('id', found.id)
-      if (error) throw error
-      res.updated++
-    } else {
-      inserts.push({ ...rec, data: clean, source: 'csv', created_by: u.user?.id ?? null })
+    const nome = pick(row, 'NOME', 'Nome_do_Aluno', 'Nome')
+    if (!nome) { res.skipped++; continue }
+    if (!clean.NOME) clean.NOME = nome
+    const targets = model === 'auto' ? models.filter((m) => appliesTo(m, clean)).map((m) => m.id) : [model]
+    if (targets.length === 0) { res.skipped++; continue }
+    for (const mid of targets) {
+      const rec = { name: nome, cpf: pick(row, 'CPF') || null, course: pick(row, 'CURSO') || null, matricula: pick(row, 'MATRICULA') || null, model: mid }
+      const k = keyOf(rec)
+      if (seen.has(k)) { res.skipped++; continue }
+      seen.add(k)
+      const found = byKey.get(k)
+      if (found) {
+        const { error } = await supabase.from('doc_students').update({ data: { ...found.data, ...clean }, matricula: rec.matricula ?? found.matricula }).eq('id', found.id)
+        if (error) throw error
+        res.updated++
+      } else {
+        inserts.push({ ...rec, data: clean, source: 'csv', created_by: u.user?.id ?? null })
+      }
     }
   }
   for (let i = 0; i < inserts.length; i += 200) {

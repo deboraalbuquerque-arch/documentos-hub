@@ -1,0 +1,22 @@
+{
+  "nome": "Ata da Banca Avaliadora – Técnico em Segurança do Trabalho (CIEP)",
+  "campos": [
+    "{{NOME}}",
+    "{{CPF}}",
+    "{{DATA_AVALIACAO_EXTENSO}}",
+    "{{HORA_INICIO}}",
+    "{{AVALIADOR_NOME}}",
+    "{{AVALIADOR_FORMACAO}}",
+    "{{AVALIADOR_REGISTRO}}",
+    "{{MARCA_APTO}}",
+    "{{MARCA_NAO_APTO}}",
+    "{{SINTESE}}",
+    "{{HORA_ENCERRAMENTO}}"
+  ],
+  "mapping": {},
+  "nomeArquivo": "ATA BANCA - {{NOME}}",
+  "requer": [
+    "HORA_INICIO"
+  ],
+  "exceto": []
+}

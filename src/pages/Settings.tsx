@@ -1,10 +1,11 @@
 import { Plug } from 'lucide-react'
 import { useAuth } from '../contexts/AuthContext'
-import { MODEL_NAME } from '../lib/diploma'
+import { useModels } from '../lib/useModels'
 import { Badge, Card, PageHeader } from '../components/ui'
 
 export function Settings() {
   const { session, roles } = useAuth()
+  const { models } = useModels()
   return (
     <div className="max-w-3xl">
       <PageHeader title="Configurações" subtitle="Seu perfil e o que está ligado ao sistema." />
@@ -20,7 +21,9 @@ export function Settings() {
         <Card>
           <h2 className="flex items-center gap-2 font-semibold"><Plug size={16} /> Modelos e integrações</h2>
           <ul className="mt-3 space-y-2 text-sm">
-            <li className="flex items-center justify-between"><span>{MODEL_NAME}</span><Badge className="bg-emerald-100 text-emerald-700">ativo</Badge></li>
+            {models.map((m) => (
+              <li key={m.id} className="flex items-center justify-between"><span>{m.nome}</span><Badge className="bg-emerald-100 text-emerald-700">modelo ativo</Badge></li>
+            ))}
             <li className="flex items-center justify-between"><span>Importação por planilha (CSV unificado)</span><Badge className="bg-emerald-100 text-emerald-700">ativo</Badge></li>
             <li className="flex items-center justify-between"><span>Sincronização automática com o SGU</span><Badge>em breve</Badge></li>
             <li className="flex items-center justify-between"><span>Envio ao Google Drive e e-mail ao aluno</span><Badge>em breve</Badge></li>

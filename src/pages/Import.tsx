@@ -5,7 +5,8 @@ import { Link } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { decodeBytes, parseCsv } from '../lib/csv'
 import { importRows, type ImportResult } from '../lib/students'
-import { Button, Card, ErrorNote, PageHeader } from '../components/ui'
+import { useModels } from '../lib/useModels'
+import { Button, Card, ErrorNote, Field, PageHeader, Select } from '../components/ui'
 
 export function Import() {
   const { canEdit } = useAuth()
@@ -13,9 +14,11 @@ export function Import() {
   const [rows, setRows] = useState<Record<string, string>[]>([])
   const [fileName, setFileName] = useState('')
   const [result, setResult] = useState<ImportResult | null>(null)
+  const [model, setModel] = useState('diploma-ead-unicorp')
+  const { models } = useModels()
 
   const run = useMutation({
-    mutationFn: () => importRows(rows),
+    mutationFn: () => importRows(rows, model),
     onSuccess: (r) => { setResult(r); setRows([]); qc.invalidateQueries({ queryKey: ['students'] }) },
   })
 
@@ -31,6 +34,19 @@ export function Import() {
     <div className="max-w-4xl">
       <PageHeader title="Importar alunos" subtitle="Suba a planilha do modelo unificado (CSV). Os alunos entram como “Pendente”." />
       {!canEdit && <ErrorNote error={new Error('Seu acesso é só de leitura.')} />}
+      <Card className="mb-4">
+        <Field label="Modelo de documento" hint={model === 'auto' ? 'Cria um documento para cada modelo que combina com a linha da planilha (pelas colunas preenchidas).' : 'Você pode trocar o modelo de cada aluno depois, no painel.'}>
+          <Select value={model} onChange={(e) => setModel(e.target.value)}>
+            <option value="auto">Automático — todos os modelos que se aplicam à planilha</option>
+            {models.map((m) => <option key={m.id} value={m.id}>{m.nome}</option>)}
+          </Select>
+        </Field>
+        {model !== 'auto' && (
+          <a className="mt-2 inline-block text-sm text-indigo-600 underline" href={`/modelos/${model}/planilha_exemplo.csv`} download>
+            Baixar planilha de exemplo deste modelo
+          </a>
+        )}
+      </Card>
       <Card>
         <label className="flex cursor-pointer flex-col items-center gap-2 rounded-lg border border-dashed border-slate-300 p-8 text-center text-sm hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800">
           <Upload size={22} />

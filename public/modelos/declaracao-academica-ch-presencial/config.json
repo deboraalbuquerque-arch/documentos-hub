@@ -1,0 +1,33 @@
+{
+  "nome": "Declaração Acadêmica de CH Presencial (EaD) – CIEP",
+  "campos": [
+    "{{NUMERO_DECLARACAO}}",
+    "{{CURSO}}",
+    "{{ORGAO_DESTINO}}",
+    "{{NOME}}",
+    "{{CPF}}",
+    "{{MATRICULA}}",
+    "{{PERIODO}}",
+    "{{DATA_CONCLUSAO}}",
+    "{{REGISTRO_NUMERO}}",
+    "{{LIVRO}}",
+    "{{FOLHA}}",
+    "{{DATA_REGISTRO}}",
+    "{{SISTEC_CODE}}",
+    "{{RESOLUCAO}}",
+    "{{DATA_PUBLICACAO_DO}}",
+    "{{ENDERECO_REALIZACAO}}",
+    "{{CH_TOTAL}}",
+    "{{CH_EAD}}",
+    "{{CH_PRESENCIAL_PREVISTA}}",
+    "{{CH_PRESENCIAL_CUMPRIDA}}",
+    "{{CH_PRESENCIAL_CUMPRIDA_EXTENSO}}",
+    "{{DATA_EMISSAO_EXTENSO}}"
+  ],
+  "mapping": {},
+  "nomeArquivo": "DECLARACAO ACADEMICA - {{NOME}}",
+  "requer": [
+    "NUMERO_DECLARACAO"
+  ],
+  "exceto": []
+}

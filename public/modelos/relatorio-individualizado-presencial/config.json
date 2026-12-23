@@ -1,0 +1,42 @@
+{
+  "nome": "Relatório Individualizado de Atividades Presenciais (EaD) – CIEP",
+  "campos": [
+    "{{CURSO}}",
+    "{{NOME}}",
+    "{{CPF}}",
+    "{{MATRICULA}}",
+    "{{PERIODO}}",
+    "{{ENDERECO_REALIZACAO}}",
+    "{{CH_PRESENCIAL_CUMPRIDA}}",
+    "{{DIARIOS}}",
+    "{{LISTAS_PRESENCA}}",
+    "{{RELATORIOS_AULA}}",
+    "{{OUTROS_REGISTROS}}",
+    "{{CH_PRESENCIAL_CUMPRIDA_EXTENSO}}",
+    "{{PERIODO_ATIVIDADES}}",
+    "{{ORGAO_DESTINO}}",
+    "{{DATA_EMISSAO_EXTENSO}}",
+    "{{AVALIADOR_NOME}}",
+    "{{AVALIADOR_FUNCAO}}",
+    "{{AVALIADOR_FORMACAO}}",
+    "{{AVALIADOR_REGISTRO}}"
+  ],
+  "mapping": {},
+  "nomeArquivo": "RELATORIO INDIVIDUALIZADO - {{NOME}}",
+  "listas": {
+    "ATIV": {
+      "coluna": "ATIVIDADES",
+      "campos": [
+        "periodo",
+        "atividade",
+        "local",
+        "ch",
+        "registro"
+      ]
+    }
+  },
+  "requer": [
+    "ATIVIDADES"
+  ],
+  "exceto": []
+}

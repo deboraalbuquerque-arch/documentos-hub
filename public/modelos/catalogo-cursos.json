@@ -1,0 +1,5138 @@
+[
+ {
+  "id": "001",
+  "nome": "Administração",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3513-05 · Técnico em Administração",
+  "perfil": "Habilitado(a) a atuar no planejamento, na gestão de pessoas, nas finanças e nos processos organizacionais de empresas e instituições. Desenvolve competências para: executar operações administrativas de planejamento, pesquisa e assessoria em gestão de pessoal, materiais, produção e serviços; aplicar conceitos e modelos de gestão em funções administrativas operacionais, de coordenação ou de chefia intermediária, sob orientação; elaborar orçamentos, fluxos de caixa e demonstrativos financeiros.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Assistente Administrativo",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar de Pessoal",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Administração",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Introdução à Teoria da Administração",
+    "ch": 70
+   },
+   {
+    "nome": "Planejamento Estratégico",
+    "ch": 60
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 50
+   },
+   {
+    "nome": "Controle e Procedimentos Administrativos e Gerenciais",
+    "ch": 80
+   },
+   {
+    "nome": "Matemática Financeira e Comercial",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão de Pessoas",
+    "ch": 60
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Organização Empresarial",
+    "ch": 40
+   },
+   {
+    "nome": "Contabilidade Básica e Gerencial",
+    "ch": 80
+   },
+   {
+    "nome": "Legislação Trabalhista, Tributária e Empresarial",
+    "ch": 80
+   },
+   {
+    "nome": "Arquivamento e Gestão de Documentos",
+    "ch": 80
+   },
+   {
+    "nome": "Redação Oficial",
+    "ch": 70
+   },
+   {
+    "nome": "Gestão de Desempenho Financeiro e Risco",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão de Qualidade",
+    "ch": 80
+   },
+   {
+    "nome": "Logística",
+    "ch": 100
+   },
+   {
+    "nome": "Marketing",
+    "ch": 100
+   },
+   {
+    "nome": "Empreendedorismo",
+    "ch": 40
+   }
+  ]
+ },
+ {
+  "id": "002",
+  "nome": "Agente Comunitário de Saúde",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3222-55 · Técnico em Agente Comunitário de Saúde",
+  "perfil": "Habilitado(a) a orientar e acompanhar indivíduos, famílias e comunidades, sob supervisão de profissional de nível superior. Desenvolve competências para: orientar e acompanhar indivíduos, famílias e a população em seu território, atuando no processo saúde-doença; identificar determinantes e condicionantes do processo saúde-doença, promovendo a saúde e reduzindo riscos individuais e coletivos; realizar mapeamento e cadastramento de dados sociais, demográficos e de saúde do território de referência.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar em Saúde Comunitária",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Agente Comunitário de Saúde",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Agente Comunitário de Saúde",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Redação Oficial",
+    "ch": 80
+   },
+   {
+    "nome": "Políticas Públicas em Saúde",
+    "ch": 80
+   },
+   {
+    "nome": "Atenção à Saúde",
+    "ch": 80
+   },
+   {
+    "nome": "Biossegurança",
+    "ch": 80
+   },
+   {
+    "nome": "Relações Humanas",
+    "ch": 80
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 60
+   },
+   {
+    "nome": "Ações Educativas em Saúde",
+    "ch": 70
+   },
+   {
+    "nome": "Saúde da Família",
+    "ch": 80
+   },
+   {
+    "nome": "Segurança Alimentar",
+    "ch": 50
+   },
+   {
+    "nome": "Doenças e Agravos",
+    "ch": 70
+   },
+   {
+    "nome": "Saúde da Criança",
+    "ch": 70
+   },
+   {
+    "nome": "Primeiros Socorros",
+    "ch": 80
+   },
+   {
+    "nome": "Epidemiologia Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Vigilância Ambiental e Saúde do Trabalhador",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas de Informações em Saúde",
+    "ch": 80
+   },
+   {
+    "nome": "Saúde da Mulher",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "003",
+  "nome": "Agricultura",
+  "eixo": "Recursos Naturais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3211-05 · Técnico Agrícola",
+  "perfil": "Habilitado(a) a planejar, executar e gerenciar a produção vegetal de forma sustentável. Desenvolve competências para: planejar, organizar e controlar a produção vegetal, aplicando Boas Práticas de Produção Agrícola BPA e critérios de sustentabilidade; elaborar e executar projetos agrícolas, orçamentos, laudos e pareceres técnicos; prestar assistência técnica em crédito rural, irrigação, drenagem e topografia na área rural.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Agricultura",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Trabalhador na Produção de Mudas e Sementes",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Agricultura",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos de Administração",
+    "ch": 70
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Agricultura Geral",
+    "ch": 50
+   },
+   {
+    "nome": "Formação, Classificação e Fertilidade dos Solos",
+    "ch": 80
+   },
+   {
+    "nome": "Matemática financeira e Comercial",
+    "ch": 80
+   },
+   {
+    "nome": "Irrigação e Drenagem",
+    "ch": 60
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Tecnologia e Produção de Sementes",
+    "ch": 40
+   },
+   {
+    "nome": "Topografia",
+    "ch": 80
+   },
+   {
+    "nome": "Fruticultura",
+    "ch": 100
+   },
+   {
+    "nome": "Culturas Graníferas e Não Graníferas",
+    "ch": 80
+   },
+   {
+    "nome": "Redação Técnica e Oficial",
+    "ch": 50
+   },
+   {
+    "nome": "Mecanização Agrícola",
+    "ch": 80
+   },
+   {
+    "nome": "Olericultura/Jardinocultura",
+    "ch": 80
+   },
+   {
+    "nome": "Silvicultura e Manejo Florestal",
+    "ch": 100
+   },
+   {
+    "nome": "Gestão Rural e Documentação Rural",
+    "ch": 100
+   },
+   {
+    "nome": "Empreendedorismo",
+    "ch": 40
+   }
+  ]
+ },
+ {
+  "id": "004",
+  "nome": "Agrimensura",
+  "eixo": "Infraestrutura",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3123-05 · Técnico em Agrimensura",
+  "perfil": "Habilitado(a) a atuar em levantamentos geodésicos, topográficos e cadastrais. Desenvolve competências para: executar levantamentos geodésicos e topográficos, utilizando equipamentos e métodos específicos; realizar a locação de obras de sistemas de transporte, civis, industriais e rurais, e a delimitação de glebas; processar e interpretar dados de sensoriamento remoto, fotografias aéreas e ferramentas de geoprocessamento.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Topografia",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Assistente em Cadastro Territorial e Planejamento Urbano",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Agrimensura",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Informática Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Cartografia",
+    "ch": 80
+   },
+   {
+    "nome": "Geodésia e Topografia",
+    "ch": 80
+   },
+   {
+    "nome": "Georreferenciamento",
+    "ch": 80
+   },
+   {
+    "nome": "Sensoriamento Remoto",
+    "ch": 80
+   },
+   {
+    "nome": "Geografia Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Solo Urbano e Rural",
+    "ch": 70
+   },
+   {
+    "nome": "Cadastro Técnico Multifinalitário",
+    "ch": 80
+   },
+   {
+    "nome": "Legislação Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Hidrografia",
+    "ch": 70
+   },
+   {
+    "nome": "Planejamento Urbano",
+    "ch": 70
+   },
+   {
+    "nome": "Métodos de Posicionamento por Satélites",
+    "ch": 80
+   },
+   {
+    "nome": "Projeto Geométrico de Estradas",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas de Informações Geográfica",
+    "ch": 80
+   },
+   {
+    "nome": "Planejamento de Loteamentos, Desmembramentos e Obras de Engenharia",
+    "ch": 80
+   },
+   {
+    "nome": "Vistorias e Arbitramentos Relativos à Agrimensura",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "005",
+  "nome": "Agroindústria",
+  "eixo": "Produção Alimentícia",
+  "cargaHoraria": 1000,
+  "cargaHorariaTexto": "1.000 h",
+  "cbo": "CBO 8181-10 · Auxiliar de Laboratório de Análises Físico-Químicas",
+  "perfil": "Habilitado(a) a atuar no processamento e no controle de qualidade de produtos agroindustriais. Desenvolve competências para: aplicar tecnologias de conservação e processamento de matérias-primas de origem animal e vegetal; implantar, executar e avaliar programas de segurança do trabalho, gestão de resíduos e higienização da produção agroindustrial; realizar análises laboratoriais de alimentos; reduzir o impacto ambiental dos processos produtivos agroindustriais.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Laboratório de Análises Físico-Químicas",
+    "ch": 350
+   },
+   {
+    "area": "II",
+    "nome": "Agente de Produção Agroindustrial",
+    "ch": 350
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Agroindústria",
+    "ch": 300
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Matemática Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Microbiologia Geral",
+    "ch": 70
+   },
+   {
+    "nome": "Química Geral",
+    "ch": 80
+   },
+   {
+    "nome": "Química Orgânica",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 60
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Química Analítica",
+    "ch": 60
+   },
+   {
+    "nome": "Química de Alimentos",
+    "ch": 70
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 40
+   },
+   {
+    "nome": "Produção Vegetal",
+    "ch": 60
+   },
+   {
+    "nome": "Produção Animal",
+    "ch": 60
+   },
+   {
+    "nome": "Bioquímica de Alimentos",
+    "ch": 60
+   },
+   {
+    "nome": "Tecnologia de Frutas e Hortaliças",
+    "ch": 60
+   },
+   {
+    "nome": "Tecnologia de Carnes e Pescado",
+    "ch": 60
+   },
+   {
+    "nome": "Análises Físico-Químicas de Alimentos",
+    "ch": 60
+   },
+   {
+    "nome": "Gestão de Processos Agroindustriais",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "006",
+  "nome": "Agropecuária",
+  "eixo": "Recursos Naturais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3211-10 · Técnico Agropecuário",
+  "perfil": "Habilitado(a) a planejar e gerenciar a produção agropecuária de forma sustentável. Desenvolve competências para: planejar, organizar e controlar a produção agropecuária, aplicando Boas Práticas de Produção Agropecuária BPA e critérios de sustentabilidade; elaborar projetos, orçamentos, laudos e pareceres técnicos para a produção rural; planejar e monitorar o manejo do solo, de matas e florestas, e a nutrição e o manejo alimentar de animais.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Agropecuária",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar em Geotecnologias e Recursos Hídricos",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Agropecuária",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Matemática Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Produção Vegetal",
+    "ch": 80
+   },
+   {
+    "nome": "Produção Animal",
+    "ch": 80
+   },
+   {
+    "nome": "Construção e Instalações Rurais",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 80
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Topografia",
+    "ch": 70
+   },
+   {
+    "nome": "Geoprocessamento",
+    "ch": 80
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 50
+   },
+   {
+    "nome": "Irrigação e Drenagem",
+    "ch": 70
+   },
+   {
+    "nome": "Gestão de Recursos Hídricos",
+    "ch": 70
+   },
+   {
+    "nome": "Mecanização Agrícola",
+    "ch": 80
+   },
+   {
+    "nome": "Manejo e Conservação do Solo",
+    "ch": 80
+   },
+   {
+    "nome": "Logística Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Produção Agropecuária",
+    "ch": 80
+   },
+   {
+    "nome": "Administração Rural",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "007",
+  "nome": "Análises Clínicas",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3242-05 · Técnico em Análises Clínicas",
+  "perfil": "Habilitado(a) a atuar, sob supervisão de profissional de nível superior, no diagnóstico laboratorial. Desenvolve competências para: executar processos operacionais do diagnóstico laboratorial nas fases pré-analítica e analítica em parasitologia, microbiologia, imunologia, hematologia e bioquímica; operar aparato tecnológico de laboratório de saúde e equipamentos analíticos e de suporte às atividades laboratoriais.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Fundamentos em Ciências Biomédicas",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar de Laboratório da Saúde",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Análises Clínicas",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Bioquímica Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Parasitologia",
+    "ch": 80
+   },
+   {
+    "nome": "Citologia e Histologia",
+    "ch": 80
+   },
+   {
+    "nome": "Anatomia e Fisiologia",
+    "ch": 80
+   },
+   {
+    "nome": "Microbiologia",
+    "ch": 80
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 60
+   },
+   {
+    "nome": "Biossegurança",
+    "ch": 70
+   },
+   {
+    "nome": "Imunologia",
+    "ch": 80
+   },
+   {
+    "nome": "Psicologia Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Bioestatística",
+    "ch": 70
+   },
+   {
+    "nome": "Primeiros Socorros",
+    "ch": 70
+   },
+   {
+    "nome": "Urinálises",
+    "ch": 80
+   },
+   {
+    "nome": "Hematologia",
+    "ch": 80
+   },
+   {
+    "nome": "Toxicologia Clínica",
+    "ch": 80
+   },
+   {
+    "nome": "Líquidos Corporais",
+    "ch": 80
+   },
+   {
+    "nome": "Vigilância em Saúde",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "008",
+  "nome": "Aquicultura",
+  "eixo": "Recursos Naturais",
+  "cargaHoraria": 1000,
+  "cargaHorariaTexto": "1.000 h",
+  "cbo": "CBO 3213-05 · Técnico em Piscicultura",
+  "perfil": "Habilitado(a) a planejar e operar sistemas de cultivo aquícola. Desenvolve competências para: implantar e operar sistemas de cultivo aquícola continentais e marinhos, elaborando os respectivos projetos; analisar a viabilidade técnica e econômica de propostas e projetos aquícolas; monitorar a qualidade da água e aplicar princípios de nutrição e manejo alimentar das espécies cultivadas; aplicar programas profiláticos, higiênicos e sanitários e implantar sistemas de controle de qualidade na produção aquícola.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Tratador de Animais de Produção Aquícola",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Supervisor da Aquicultura",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Aquicultura",
+    "ch": 300
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Anatomia e Fisiologia de Animais Aquáticos",
+    "ch": 80
+   },
+   {
+    "nome": "Matemática",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 80
+   },
+   {
+    "nome": "Limnologia",
+    "ch": 80
+   },
+   {
+    "nome": "Aquicultura I",
+    "ch": 80
+   },
+   {
+    "nome": "Construções Aquícolas",
+    "ch": 60
+   },
+   {
+    "nome": "Aquicultura II",
+    "ch": 70
+   },
+   {
+    "nome": "Redação e Comunicação",
+    "ch": 50
+   },
+   {
+    "nome": "Nutrição Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Produção de Plantas Aquáticas",
+    "ch": 70
+   },
+   {
+    "nome": "Aquicultura III",
+    "ch": 60
+   },
+   {
+    "nome": "Elaboração de Projetos Aquícolas",
+    "ch": 70
+   },
+   {
+    "nome": "Tecnologia do Pescado",
+    "ch": 50
+   },
+   {
+    "nome": "Meio Ambiente e Sustentabilidade",
+    "ch": 50
+   },
+   {
+    "nome": "Sanidade de Organismos Aquáticos",
+    "ch": 70
+   }
+  ]
+ },
+ {
+  "id": "009",
+  "nome": "Automação Industrial",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1230,
+  "cargaHorariaTexto": "1.230 h",
+  "cbo": "CBO 3001-05 · Técnico em Automação Industrial",
+  "perfil": "Habilitado(a) a desenvolver e manter sistemas automatizados em processos industriais. Desenvolve competências para: desenvolver e integrar soluções de automação para a medição e o controle de variáveis em processos industriais; planejar, instalar e manter equipamentos automatizados e sistemas robotizados de controle de processos; realizar medições, testes e calibrações em equipamentos eletroeletrônicos empregados no controle de processos.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Montador de Equipamentos Eletroeletrônicos",
+    "ch": 430
+   },
+   {
+    "area": "II",
+    "nome": "Instrumentista Industrial",
+    "ch": 500
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Automação Industrial",
+    "ch": 300
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Informática",
+    "ch": 50
+   },
+   {
+    "nome": "Eletricidade",
+    "ch": 50
+   },
+   {
+    "nome": "Eletrotécnica",
+    "ch": 50
+   },
+   {
+    "nome": "Desenho técnico",
+    "ch": 40
+   },
+   {
+    "nome": "Desenho Auxiliado por Computador",
+    "ch": 30
+   },
+   {
+    "nome": "Eletrônica Básica",
+    "ch": 50
+   },
+   {
+    "nome": "Lógica de Programação",
+    "ch": 60
+   },
+   {
+    "nome": "Materiais e Equipamentos Industriais",
+    "ch": 70
+   },
+   {
+    "nome": "Normas de Segurança de Trabalho",
+    "ch": 30
+   },
+   {
+    "nome": "Servomecanismo e Motores Elétricos",
+    "ch": 60
+   },
+   {
+    "nome": "Eletrônica Digital",
+    "ch": 50
+   },
+   {
+    "nome": "Máquinas Elétricas",
+    "ch": 60
+   },
+   {
+    "nome": "Sensores e Atuadores",
+    "ch": 50
+   },
+   {
+    "nome": "Instalações Elétricas Industriais",
+    "ch": 60
+   },
+   {
+    "nome": "Instrumentação Industrial",
+    "ch": 60
+   },
+   {
+    "nome": "Programação",
+    "ch": 60
+   },
+   {
+    "nome": "CLP. Controle Lógico Programáveis",
+    "ch": 40
+   },
+   {
+    "nome": "Robótica",
+    "ch": 60
+   },
+   {
+    "nome": "Acionamentos Elétricos",
+    "ch": 60
+   },
+   {
+    "nome": "Automação e Controle",
+    "ch": 60
+   },
+   {
+    "nome": "Sistemas Supervisórios",
+    "ch": 40
+   },
+   {
+    "nome": "Redes Industriais",
+    "ch": 60
+   },
+   {
+    "nome": "Projeto Integrado",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "010",
+  "nome": "Biotecnologia",
+  "eixo": "Produção Industrial",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3253-05 · Técnico em Biotecnologia",
+  "perfil": "Habilitado(a) a atuar diretamente em laboratórios e processos industriais de biociências. Desenvolve competências para: executar atividades laboratoriais de biotecnologia e biociências, controlando e monitorando processos industriais e laboratoriais; preparar materiais, meios de cultura, soluções e reagentes para análises e experimentos; cultivar in vivo e in vitro microrganismos, células e tecidos animais e vegetais.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Laboratório",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar Técnico em Biotecnologia",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Biotecnologia",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos de Laboratório",
+    "ch": 80
+   },
+   {
+    "nome": "Biologia Celular",
+    "ch": 80
+   },
+   {
+    "nome": "Química Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Biossegurança",
+    "ch": 80
+   },
+   {
+    "nome": "Biologia Molecular",
+    "ch": 80
+   },
+   {
+    "nome": "Bioquímica",
+    "ch": 60
+   },
+   {
+    "nome": "Parasitologia",
+    "ch": 70
+   },
+   {
+    "nome": "Histologia",
+    "ch": 80
+   },
+   {
+    "nome": "Bioestatística",
+    "ch": 50
+   },
+   {
+    "nome": "Imunologia",
+    "ch": 70
+   },
+   {
+    "nome": "Microbiologia",
+    "ch": 70
+   },
+   {
+    "nome": "Toxicologia",
+    "ch": 80
+   },
+   {
+    "nome": "Biotecnologia",
+    "ch": 80
+   },
+   {
+    "nome": "Biofármacos",
+    "ch": 80
+   },
+   {
+    "nome": "Análise Físico-Química",
+    "ch": 80
+   },
+   {
+    "nome": "Tecnologia Enzimática",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "011",
+  "nome": "Contabilidade",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3511-05 · Técnico de Contabilidade",
+  "perfil": "Habilitado(a) a atuar diretamente em processos administrativos, fiscais e contábeis, sempre sob supervisão de um contabilista. Desenvolve competências para: executar processos administrativos e contábeis; classificar documentos contábeis, fiscais e não fiscais; calcular tributos federais, estaduais e municipais; prestar atendimento à fiscalização, apresentando documentos, livros e relatórios contábeis; elaborar planos de determinação das taxas de depreciação, exaustão e amortização de bens.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Contabilidade",
+    "ch": 350
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar Financeiro",
+    "ch": 250
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Contabilidade",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos de Contabilidade",
+    "ch": 60
+   },
+   {
+    "nome": "Direito Aplicado",
+    "ch": 70
+   },
+   {
+    "nome": "Inglês instrumental",
+    "ch": 40
+   },
+   {
+    "nome": "Prática para a Constituição de Sociedades",
+    "ch": 70
+   },
+   {
+    "nome": "Matemática Financeira e Comercial",
+    "ch": 40
+   },
+   {
+    "nome": "Contabilidade Comercial",
+    "ch": 70
+   },
+   {
+    "nome": "Informática na Contabilidade",
+    "ch": 30
+   },
+   {
+    "nome": "Direito Trabalhista",
+    "ch": 40
+   },
+   {
+    "nome": "Prática Trabalhista e Previdenciária",
+    "ch": 50
+   },
+   {
+    "nome": "Contabilidade de Custos",
+    "ch": 50
+   },
+   {
+    "nome": "Arquivamento e Gestão de Documentos",
+    "ch": 50
+   },
+   {
+    "nome": "Redação Oficial",
+    "ch": 30
+   },
+   {
+    "nome": "Economia e Mercado",
+    "ch": 50
+   },
+   {
+    "nome": "Contabilidade Tributária",
+    "ch": 50
+   },
+   {
+    "nome": "Contabilidade Bancária",
+    "ch": 50
+   },
+   {
+    "nome": "Análise de Demonstrações Contábeis",
+    "ch": 50
+   }
+  ]
+ },
+ {
+  "id": "012",
+  "nome": "Cuidados de Idosos",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 5162-10 · Cuidador de Idosos",
+  "perfil": "Habilitado(a) a atuar diretamente no cuidado e na promoção da saúde e dignidade da pessoa idosa. Desenvolve competências para: acompanhar idosos a serviços previdenciários, de assistência social e de saúde; administrar medicação oral e tópica conforme prescrição médica; auxiliar a pessoa idosa nas atividades básicas e instrumentais da vida diária; cuidar de pessoas idosas, dependentes ou independentes, nos aspectos físico, mental, social e cultural.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Cuidados de Idosos",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Cuidador de Idoso",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Cuidados de Idosos",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Gerontologia e Geriatria",
+    "ch": 60
+   },
+   {
+    "nome": "Anatomia e Fisiologia Humana",
+    "ch": 60
+   },
+   {
+    "nome": "Prevenção de Acidentes Domésticos",
+    "ch": 50
+   },
+   {
+    "nome": "Primeiros Socorros",
+    "ch": 70
+   },
+   {
+    "nome": "Doenças Crônicas",
+    "ch": 60
+   },
+   {
+    "nome": "Saúde e Bem Estar do Idoso",
+    "ch": 50
+   },
+   {
+    "nome": "Nutrição",
+    "ch": 60
+   },
+   {
+    "nome": "Psicologia Aplicada",
+    "ch": 40
+   },
+   {
+    "nome": "Políticas Públicas do Idoso",
+    "ch": 50
+   },
+   {
+    "nome": "Atividades Físicas para a Pessoa Idosa",
+    "ch": 50
+   },
+   {
+    "nome": "Higiene Pessoal",
+    "ch": 50
+   },
+   {
+    "nome": "Saúde Mental",
+    "ch": 70
+   },
+   {
+    "nome": "Cuidados Paliativos",
+    "ch": 70
+   },
+   {
+    "nome": "Farmacologia Aplicada",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "013",
+  "nome": "Defesa Civil",
+  "eixo": "Segurança",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3516-05 · Técnico em Segurança do Trabalho",
+  "perfil": "Habilitado(a) a atuar diretamente na gestão de riscos e na resposta a desastres. Desenvolve competências para: gerenciar riscos e desastres, realizando o monitoramento preventivo de eventos adversos; monitorar mudanças climáticas, alertas de emergência e sistemas de informações geográficas; coordenar, de forma estratégica, secretarias, entidades e órgãos públicos, privados e ONGs; orientar e mobilizar comunidades para a prevenção, preparação, resposta e recuperação em desastres.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar em Gestão de Riscos",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Assistente Técnico em Gestão de Desastres",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Defesa Civil",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Comunicação e Expressão",
+    "ch": 60
+   },
+   {
+    "nome": "Informática",
+    "ch": 60
+   },
+   {
+    "nome": "Cartografia Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Introdução a Gestão de Riscos",
+    "ch": 70
+   },
+   {
+    "nome": "Análise de Risco",
+    "ch": 60
+   },
+   {
+    "nome": "Educação e Participação Comunitária Aplicada a Gestão de Riscos",
+    "ch": 50
+   },
+   {
+    "nome": "Administração para Emergência e Desastres",
+    "ch": 60
+   },
+   {
+    "nome": "Elaboração de Mapas de Risco e Ameaças Múltiplas",
+    "ch": 40
+   },
+   {
+    "nome": "Planejamento Territorial Aplicado",
+    "ch": 50
+   },
+   {
+    "nome": "Gestão Ambiental e Desenvolvimento Socioambiental",
+    "ch": 50
+   },
+   {
+    "nome": "Monitoramento de Eventos Extremos",
+    "ch": 50
+   },
+   {
+    "nome": "Avaliação de Danos e Análise de Necessidades",
+    "ch": 70
+   },
+   {
+    "nome": "Geotécnia Aplicada a Gestão de Riscos",
+    "ch": 70
+   },
+   {
+    "nome": "Montagem de Abrigos Temporários e Construção de Cenários de Risco",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "014",
+  "nome": "Desenvolvimento de Sistemas",
+  "eixo": "Informação e Comunicação",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3171-10 · Desenvolvedor de Sistemas de Tecnologia da Informação",
+  "perfil": "Habilitado(a) a atuar diretamente na criação e manutenção de sistemas computacionais. Desenvolve competências para: desenvolver sistemas computacionais utilizando ambientes de desenvolvimento, dimensionando requisitos e funcionalidades; realizar testes funcionais de programas de computador e aplicativos, mantendo registros para análise e refinamento de resultados; executar manutenção de programas de computador, aplicações e rotinas, além de suporte técnico.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Agente de Inclusão Digital em Centros Públicos de Acesso à Internet",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Programador de Sistemas",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Desenvolvimento de Sistemas",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Comunicação e Expressão",
+    "ch": 80
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 80
+   },
+   {
+    "nome": "Fundamentos de Computação",
+    "ch": 80
+   },
+   {
+    "nome": "Lógica de Programação",
+    "ch": 80
+   },
+   {
+    "nome": "Análise e Projeto de Sistemas",
+    "ch": 80
+   },
+   {
+    "nome": "Programação Estruturada",
+    "ch": 60
+   },
+   {
+    "nome": "Sistemas Operacionais",
+    "ch": 70
+   },
+   {
+    "nome": "Linguagem de Programação Orientada a Objeto",
+    "ch": 80
+   },
+   {
+    "nome": "Banco de Dados",
+    "ch": 50
+   },
+   {
+    "nome": "Redes de Computadores",
+    "ch": 70
+   },
+   {
+    "nome": "Programação para Web",
+    "ch": 70
+   },
+   {
+    "nome": "HTML e PHP",
+    "ch": 80
+   },
+   {
+    "nome": "Programação para Dispositivos Móveis",
+    "ch": 80
+   },
+   {
+    "nome": "Engenharia de Software",
+    "ch": 80
+   },
+   {
+    "nome": "Desenvolvimento de Sistemas",
+    "ch": 80
+   },
+   {
+    "nome": "Inteligência Artificial",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "015",
+  "nome": "Design Gráfico",
+  "eixo": "Produção Cultural e Design",
+  "cargaHoraria": 1000,
+  "cargaHorariaTexto": "1.000 h",
+  "cbo": "CBO 3713-05 · Técnico em Programação Visual",
+  "perfil": "Habilitado(a) a atuar diretamente na criação e execução de projetos de comunicação visual. Desenvolve competências para: coordenar e executar projetos de comunicação visual de mídias impressas e digitais, seguindo normas técnicas de propriedade intelectual, acessibilidade, usabilidade e sustentabilidade; aplicar e implementar sinalizações, ilustrações e tipografias em projetos de design gráfico; implementar animações e recursos de usabilidade em projetos de design gráfico.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Ilustrador",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Comunicador Digital",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Design Gráfico",
+    "ch": 300
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "História da Arte e do Design Gráfico",
+    "ch": 80
+   },
+   {
+    "nome": "Desenho e Ilustração",
+    "ch": 80
+   },
+   {
+    "nome": "Produção Gráfica",
+    "ch": 80
+   },
+   {
+    "nome": "Estética da Imagem",
+    "ch": 80
+   },
+   {
+    "nome": "Software de Design Gráfico I",
+    "ch": 80
+   },
+   {
+    "nome": "Marca e Branding",
+    "ch": 60
+   },
+   {
+    "nome": "Arte Contemporânea",
+    "ch": 60
+   },
+   {
+    "nome": "Software de Design Gráfico II",
+    "ch": 80
+   },
+   {
+    "nome": "Web Design I",
+    "ch": 50
+   },
+   {
+    "nome": "Semiótica",
+    "ch": 50
+   },
+   {
+    "nome": "Software de Design Gráfico III",
+    "ch": 60
+   },
+   {
+    "nome": "Web Design II",
+    "ch": 60
+   },
+   {
+    "nome": "Marketing",
+    "ch": 60
+   },
+   {
+    "nome": "Gestão de Projetos",
+    "ch": 60
+   },
+   {
+    "nome": "Empreendedorismo",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "016",
+  "nome": "Designer de Interiores",
+  "eixo": "Produção Cultural e Design",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3751-05 · Designer de Interiores",
+  "perfil": "Habilitado(a) a atuar diretamente na criação e execução de projetos de interiores. Desenvolve competências para: criar, desenvolver e viabilizar a execução de projetos de interiores residenciais, comerciais, de vitrines e exposições; orientar e desenvolver projetos com base em ergonomia, desenho universal, conforto, saúde e bem-estar; desenvolver esboços, perspectivas e desenhos técnicos, representando elementos de projeto em espaço bi e tridimensional.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar em Design de Interiores",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Cadista para a Construção Civil",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Designer de Interiores",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Comunicação e Expressão",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 80
+   },
+   {
+    "nome": "Instalações Prediais",
+    "ch": 80
+   },
+   {
+    "nome": "História do Mobiliário e da Arte",
+    "ch": 80
+   },
+   {
+    "nome": "Design de Interiores Residenciais",
+    "ch": 80
+   },
+   {
+    "nome": "Design de Interiores Comerciais",
+    "ch": 60
+   },
+   {
+    "nome": "Fotografia e Luminotécnica",
+    "ch": 70
+   },
+   {
+    "nome": "Desenho Arquitetônico e de Apresentação",
+    "ch": 80
+   },
+   {
+    "nome": "Software e Desenho Técnico",
+    "ch": 50
+   },
+   {
+    "nome": "Paisagismo",
+    "ch": 70
+   },
+   {
+    "nome": "Ergonomia Aplicada",
+    "ch": 70
+   },
+   {
+    "nome": "Modelos Tridimensionais",
+    "ch": 80
+   },
+   {
+    "nome": "Metodologia de Projeto",
+    "ch": 80
+   },
+   {
+    "nome": "Meios de Representação",
+    "ch": 80
+   },
+   {
+    "nome": "Materiais e processos – Conforto no Ambiente",
+    "ch": 80
+   },
+   {
+    "nome": "Design e Mercado – Empreendedorismo",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "017",
+  "nome": "Edificações",
+  "eixo": "Infraestrutura",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3121-05 · Técnico de Edificações",
+  "perfil": "Habilitado(a) a atuar no planejamento, na execução e na gestão de obras civis. Desenvolve competências para: desenvolver projetos de arquitetura, estrutura, instalações elétricas e hidrossanitárias de edificações de até 80 m², usando meios físicos ou digitais; elaborar orçamentos de obras e serviços de construção civil; planejar a execução dos serviços de construção e manutenção predial; executar obras e serviços de construção e manutenção predial.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Cadista para a Construção Civil",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Desenhista de Arquitetura",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Edificações",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Organização e Normas de Trabalho",
+    "ch": 20
+   },
+   {
+    "nome": "Desenho Técnico",
+    "ch": 60
+   },
+   {
+    "nome": "Tópicos de Informática e CAD",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão da Qualidade",
+    "ch": 20
+   },
+   {
+    "nome": "Resistência dos Materiais",
+    "ch": 60
+   },
+   {
+    "nome": "Tópico de Mecânica dos Solos",
+    "ch": 40
+   },
+   {
+    "nome": "Topografia",
+    "ch": 80
+   },
+   {
+    "nome": "Tópicos de Topografia e GPS",
+    "ch": 40
+   },
+   {
+    "nome": "Desenho de Arquitetura",
+    "ch": 80
+   },
+   {
+    "nome": "Tecnologia de Obras de Infraestrutura",
+    "ch": 80
+   },
+   {
+    "nome": "Instalações Hidráulicas e Sanitárias",
+    "ch": 80
+   },
+   {
+    "nome": "Estabilidade das Construções",
+    "ch": 40
+   },
+   {
+    "nome": "Materiais de Construção",
+    "ch": 60
+   },
+   {
+    "nome": "Levantamento Topográfico Plani-Altimétrico",
+    "ch": 60
+   },
+   {
+    "nome": "Tecnologias de Obras de Superestrutura e Acabamento",
+    "ch": 80
+   },
+   {
+    "nome": "Instalações Elétricas e Comunicações",
+    "ch": 80
+   },
+   {
+    "nome": "Estrutura e Desenho de Estrutura",
+    "ch": 60
+   },
+   {
+    "nome": "Planejamento e Custo de Obras",
+    "ch": 80
+   },
+   {
+    "nome": "Tecnologia do Concreto e Argamassa",
+    "ch": 40
+   },
+   {
+    "nome": "Tópicos de Fundações",
+    "ch": 40
+   },
+   {
+    "nome": "Segurança e Higiene do Trabalho",
+    "ch": 20
+   }
+  ]
+ },
+ {
+  "id": "018",
+  "nome": "Eletromecânica",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3003-05 · Auxiliar Técnico de Instalações Eletromecânicas",
+  "perfil": "Habilitado(a) a planejar, instalar e manter máquinas e equipamentos eletromecânicos industriais. Desenvolve competências para: planejar, controlar e executar a instalação, a manutenção e a entrega técnica de máquinas e equipamentos eletromecânicos industriais, atendendo normas de qualidade, saúde e segurança; elaborar projetos de produtos relacionados a máquinas e equipamentos eletromecânicos, especificando materiais para construção mecânica e elétrica.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Técnico em Fundamentos de Eletromecânica",
+    "ch": 360
+   },
+   {
+    "area": "II",
+    "nome": "Mecânico de Fabricação",
+    "ch": 430
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Eletromecânica",
+    "ch": 410
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Redação Técnica 1221",
+    "ch": 60
+   },
+   {
+    "nome": "Psicologia do Trabalho 670",
+    "ch": 60
+   },
+   {
+    "nome": "Informática Aplicada e Eletrodinâmica 3720",
+    "ch": 60
+   },
+   {
+    "nome": "Gestão de Qualidade 900",
+    "ch": 70
+   },
+   {
+    "nome": "Education Ambiental 3244",
+    "ch": 50
+   },
+   {
+    "nome": "Elétrica Básica 100",
+    "ch": 60
+   },
+   {
+    "nome": "Segurança no Trabalho 1168",
+    "ch": 50
+   },
+   {
+    "nome": "Metrologia Dimensional 1989",
+    "ch": 50
+   },
+   {
+    "nome": "Desenho Técnico 151",
+    "ch": 50
+   },
+   {
+    "nome": "Tecnologia de Mecânica 578",
+    "ch": 50
+   },
+   {
+    "nome": "Controlador Lógico Programável 935",
+    "ch": 50
+   },
+   {
+    "nome": "Tecnologia de Soldagem 978",
+    "ch": 60
+   },
+   {
+    "nome": "Tecnologia de Materiais 1737",
+    "ch": 60
+   },
+   {
+    "nome": "Eletricidade Aplicada 1050",
+    "ch": 60
+   },
+   {
+    "nome": "Desenho Auxiliar por Computador 845",
+    "ch": 80
+   },
+   {
+    "nome": "Motores a Diesel 2967",
+    "ch": 70
+   },
+   {
+    "nome": "Sistema de Trem de Força, Freio e Direção 2899",
+    "ch": 70
+   },
+   {
+    "nome": "Hidráulica e Pneumática 1011",
+    "ch": 70
+   },
+   {
+    "nome": "Manutenção Mecânica 3082",
+    "ch": 70
+   },
+   {
+    "nome": "Sistema de Produção 2632",
+    "ch": 50
+   }
+  ]
+ },
+ {
+  "id": "019",
+  "nome": "Eletrônica",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3132-05 · Técnico de Manutenção Eletrônica",
+  "perfil": "Habilitado(a) a planejar, executar e manter projetos e sistemas eletrônicos. Desenvolve competências para: planejar, controlar e executar projetos eletrônicos com dispositivos das áreas de eletrônica analógica, digital, de potência e microcontrolada; executar e supervisionar a instalação e a manutenção de equipamentos e sistemas eletrônicos e robotizados, inclusive de telemetria e telecomunicações; realizar medições, testes, calibrações e comissionamento de equipamentos eletrônicos.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Técnico em Eletrônica",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Reparador de Circuitos Eletrônicos",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Eletrônica",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Matemática Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Eletricidade Básica",
+    "ch": 80
+   },
+   {
+    "nome": "Eletrônica Analógica",
+    "ch": 80
+   },
+   {
+    "nome": "Metrologia",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 80
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Eletrônica de Potência",
+    "ch": 70
+   },
+   {
+    "nome": "Eletrônica Digital",
+    "ch": 80
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 50
+   },
+   {
+    "nome": "Circuitos Eletrônicos em Corrente Continua",
+    "ch": 70
+   },
+   {
+    "nome": "Controladores Lógicos Programáveis",
+    "ch": 70
+   },
+   {
+    "nome": "Sistemas Digitais",
+    "ch": 80
+   },
+   {
+    "nome": "Circuitos Eletrônicos em Corrente Alternada",
+    "ch": 80
+   },
+   {
+    "nome": "Desenho Assistido por Computador",
+    "ch": 80
+   },
+   {
+    "nome": "Microcontroladores",
+    "ch": 80
+   },
+   {
+    "nome": "Instrumentação Industrial",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "020",
+  "nome": "Eletrotécnica",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3131-05 · Eletrotécnico",
+  "perfil": "Habilitado(a) a planejar, instalar e manter sistemas elétricos. Desenvolve competências para: planejar, controlar e executar a instalação e a manutenção de sistemas e instalações elétricas industriais, prediais e residenciais; elaborar e desenvolver projetos de instalações elétricas, sistemas de acionamentos e automação industrial e infraestrutura para telecomunicações em edificações; aplicar medidas para o uso eficiente da energia elétrica e de fontes energéticas alternativas.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Técnico em Eletricidade",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Instalador de Sistemas de Acionamentos Elétricos",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Eletrotécnica",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Gestão e Qualidade 900",
+    "ch": 40
+   },
+   {
+    "nome": "Psicologia do Trabalho 670",
+    "ch": 40
+   },
+   {
+    "nome": "Desenho Técnico 845",
+    "ch": 50
+   },
+   {
+    "nome": "Eletricidade Básica 100",
+    "ch": 60
+   },
+   {
+    "nome": "Saúde e Segurança do Trabalho 1168",
+    "ch": 50
+   },
+   {
+    "nome": "Eletrônica Básica 813",
+    "ch": 80
+   },
+   {
+    "nome": "Eletrônica Digital I 996",
+    "ch": 80
+   },
+   {
+    "nome": "Circuitos Elétricos 2152",
+    "ch": 60
+   },
+   {
+    "nome": "Eletrônica Digital II 613",
+    "ch": 60
+   },
+   {
+    "nome": "Linguagem de Programação I 930",
+    "ch": 80
+   },
+   {
+    "nome": "Mecânica 680",
+    "ch": 50
+   },
+   {
+    "nome": "Comandos Elétricos 684",
+    "ch": 50
+   },
+   {
+    "nome": "Eletrônica de Potência 984",
+    "ch": 50
+   },
+   {
+    "nome": "Motores Elétricos 2667",
+    "ch": 50
+   },
+   {
+    "nome": "Eletrotécnica 878",
+    "ch": 70
+   },
+   {
+    "nome": "CLP 935",
+    "ch": 50
+   },
+   {
+    "nome": "Automação 1036",
+    "ch": 50
+   },
+   {
+    "nome": "Manutenção Elétrica 3082",
+    "ch": 50
+   },
+   {
+    "nome": "Linguagem de Programação II 2734",
+    "ch": 50
+   },
+   {
+    "nome": "Hidráulica e Pneumática 1011",
+    "ch": 50
+   },
+   {
+    "nome": "Projeto Integrador 308",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "021",
+  "nome": "Enfermagem",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3222-05 · Técnico de Enfermagem",
+  "perfil": "Habilitado(a) a atuar, sob supervisão do Enfermeiro, em ações de cuidado integral à saúde. Desenvolve competências para: realizar, sob supervisão do Enfermeiro, cuidados integrais de enfermagem a indivíduos, famílias e grupos sociais vulneráveis ou não; atuar na promoção, prevenção, recuperação e reabilitação dos processos de saúde-doença em todo o ciclo vital.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Enfermagem",
+    "ch": 600
+   },
+   {
+    "area": "II",
+    "nome": "Assistente Técnico em Enfermagem",
+    "ch": 360
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Enfermagem",
+    "ch": 240
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Anatomia e Fisiologia Humana",
+    "ch": 50
+   },
+   {
+    "nome": "Higiene e Profilaxia",
+    "ch": 50
+   },
+   {
+    "nome": "Introdução à Enfermagem I",
+    "ch": 80
+   },
+   {
+    "nome": "Microbiologia e Parasitologia",
+    "ch": 50
+   },
+   {
+    "nome": "Enfermagem em Saúde Coletiva I",
+    "ch": 60
+   },
+   {
+    "nome": "Nutrição e Dietética",
+    "ch": 50
+   },
+   {
+    "nome": "Psicologia Aplicada e Ética Profissional I",
+    "ch": 30
+   },
+   {
+    "nome": "Normas de Segurança do Trabalho",
+    "ch": 30
+   },
+   {
+    "nome": "Enfermagem Médica I",
+    "ch": 100
+   },
+   {
+    "nome": "Enfermagem Cirúrgica I",
+    "ch": 100
+   },
+   {
+    "nome": "Enfermagem Materno Infantil I",
+    "ch": 100
+   },
+   {
+    "nome": "Enfermagem e Neuropsiquiatria I",
+    "ch": 30
+   },
+   {
+    "nome": "Noções de Administração em Enfermagem I",
+    "ch": 30
+   },
+   {
+    "nome": "Qualidade na Proteção de Serviço",
+    "ch": 20
+   },
+   {
+    "nome": "Farmacologia",
+    "ch": 20
+   },
+   {
+    "nome": "Introdução à Enfermagem II",
+    "ch": 20
+   },
+   {
+    "nome": "Enfermagem em Saúde Coletiva II",
+    "ch": 40
+   },
+   {
+    "nome": "Psicologia Aplicada e Ética Profissional II",
+    "ch": 20
+   },
+   {
+    "nome": "Enfermagem Médica II",
+    "ch": 40
+   },
+   {
+    "nome": "Enfermagem Cirúrgica II",
+    "ch": 40
+   },
+   {
+    "nome": "Enfermagem Materno Infantil II",
+    "ch": 40
+   },
+   {
+    "nome": "Enfermagem em Unidade de Terapia Intensiva",
+    "ch": 40
+   },
+   {
+    "nome": "Enfermagem de Urgência e Emergência",
+    "ch": 50
+   },
+   {
+    "nome": "Enfermagem e Neuropsiquiatria II",
+    "ch": 20
+   },
+   {
+    "nome": "Gestão em Saúde Pública",
+    "ch": 30
+   },
+   {
+    "nome": "Noções de Administração em Enfermagem II",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "022",
+  "nome": "Equipamentos Biomédicos",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 9153-05 · Técnico em Manutenção de Equipamentos e Instrumentos Médico-Hospitalares",
+  "perfil": "Habilitado(a) a instalar, calibrar e manter equipamentos médico-hospitalares. Desenvolve competências para: executar as ações planejadas de manutenção preventiva, preditiva e corretiva, instalação, montagem, medições e testes de equipamentos médicos; analisar e executar testes de calibração e aferição de equipamentos médico-hospitalares e analisar tecnicamente os certificados de calibração.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Eletricista Industrial",
+    "ch": 330
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar Técnico em Manutenção de Equipamentos Biomédicos",
+    "ch": 410
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Equipamentos Biomédicos",
+    "ch": 460
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Tópicos Introdutórios",
+    "ch": 40
+   },
+   {
+    "nome": "Fundamentos de Eletricidade",
+    "ch": 50
+   },
+   {
+    "nome": "Instalações e Tecnologia de Apoio Hospitalar",
+    "ch": 40
+   },
+   {
+    "nome": "Noções de Anatomia e Fisiologia Humana",
+    "ch": 60
+   },
+   {
+    "nome": "Eletrônica Analógica",
+    "ch": 70
+   },
+   {
+    "nome": "Eletrônica Digital",
+    "ch": 70
+   },
+   {
+    "nome": "Equipamentos de Baixa Complexidade",
+    "ch": 80
+   },
+   {
+    "nome": "Instalações Elétricas em Ambientes de Saúde",
+    "ch": 40
+   },
+   {
+    "nome": "Pneumática Aplicada",
+    "ch": 40
+   },
+   {
+    "nome": "Equipamentos de Média Complexidade",
+    "ch": 80
+   },
+   {
+    "nome": "Manutenção de Equipamentos de Baixa Complexidade",
+    "ch": 70
+   },
+   {
+    "nome": "Microprocessadores e Sinais Biológicos",
+    "ch": 100
+   },
+   {
+    "nome": "Análise de Circuitos Eletrônicos",
+    "ch": 100
+   },
+   {
+    "nome": "Segurança, Regulação e Infecção Hospitalar",
+    "ch": 80
+   },
+   {
+    "nome": "Manutenção de Equipamentos Média e Alta Complexidade",
+    "ch": 80
+   },
+   {
+    "nome": "Equipamentos de Alta Complexidade",
+    "ch": 80
+   },
+   {
+    "nome": "Calibração e Metrologia Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Gerenciamento de Equipamentos",
+    "ch": 40
+   }
+  ]
+ },
+ {
+  "id": "023",
+  "nome": "Estética",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1230,
+  "cargaHorariaTexto": "1.230 h",
+  "cbo": "CBO 3221-30 · Esteticista",
+  "perfil": "Habilitado(a) a executar procedimentos estéticos faciais, corporais e capilares. Desenvolve competências para: executar procedimentos estéticos faciais, corporais e capilares, utilizando produtos cosméticos, técnicas e equipamentos registrados na Anvisa; avaliar as condições da pele por meio de anamnese, selecionar procedimentos estéticos e orientar sobre cuidados pós-procedimento; utilizar técnicas manuais, associadas ou não a equipamentos, tecnologias e produtos cosméticos.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Maquiador",
+    "ch": 430
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar Técnico em Estética Corporal e Facial",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Estética",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Linguagem e Comunicação",
+    "ch": 50
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Psicologia do Trabalho",
+    "ch": 40
+   },
+   {
+    "nome": "imagem Pessoal, Estilo e Maquiagem",
+    "ch": 60
+   },
+   {
+    "nome": "Anatomia e Fisiologia Humana",
+    "ch": 80
+   },
+   {
+    "nome": "Introdução a Podologia",
+    "ch": 60
+   },
+   {
+    "nome": "Noções de Química Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Normas de Segurança de Trabalho",
+    "ch": 30
+   },
+   {
+    "nome": "Cosmetologia Aplicada a Estética",
+    "ch": 60
+   },
+   {
+    "nome": "Fundamentos de Nutrição na Estética",
+    "ch": 60
+   },
+   {
+    "nome": "Anatomia e Fisiologia da Pele",
+    "ch": 60
+   },
+   {
+    "nome": "Estética Capilar",
+    "ch": 60
+   },
+   {
+    "nome": "Estética Corporal",
+    "ch": 80
+   },
+   {
+    "nome": "Estética Facial",
+    "ch": 80
+   },
+   {
+    "nome": "Introdução a Eletroestética",
+    "ch": 60
+   },
+   {
+    "nome": "Processos Operatórios",
+    "ch": 60
+   },
+   {
+    "nome": "Bioquímica Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Depilação",
+    "ch": 50
+   },
+   {
+    "nome": "Terapias Alternativas",
+    "ch": 50
+   },
+   {
+    "nome": "Gestão de Serviços de Saúde e Estética",
+    "ch": 60
+   },
+   {
+    "nome": "Empreendedorismo",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "024",
+  "nome": "Eventos",
+  "eixo": "Turismo, Hospitalidade e Lazer",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3548-20 · Organizador de Evento",
+  "perfil": "Habilitado(a) a planejar, organizar e executar eventos. Desenvolve competências para: prospectar e planejar eventos de acordo com o público-alvo, as necessidades dos clientes e o mercado; promover ações de comercialização e divulgação relacionadas ao evento; coordenar e realizar a execução do evento: montagem, decoração, serviços técnicos, logísticos e operacionais; apoiar o planejamento e a operação de serviços de alimentos e bebidas.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Planejamento de Eventos",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Organizador de Eventos",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Eventos",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Português Instrumental",
+    "ch": 60
+   },
+   {
+    "nome": "Informática",
+    "ch": 60
+   },
+   {
+    "nome": "Matemática",
+    "ch": 50
+   },
+   {
+    "nome": "Planejamento de Eventos",
+    "ch": 70
+   },
+   {
+    "nome": "Custos e Orçamentos para Eventos",
+    "ch": 60
+   },
+   {
+    "nome": "Administração de Empresas de Eventos",
+    "ch": 50
+   },
+   {
+    "nome": "Cerimonial, Protocolo e Oratória",
+    "ch": 60
+   },
+   {
+    "nome": "Responsabilidade Social e Ambiental",
+    "ch": 40
+   },
+   {
+    "nome": "Técnicas de Negociação para Eventos",
+    "ch": 50
+   },
+   {
+    "nome": "Etiqueta",
+    "ch": 50
+   },
+   {
+    "nome": "Organização de Eventos",
+    "ch": 50
+   },
+   {
+    "nome": "Layout de Espaços e Decoração para Eventos",
+    "ch": 70
+   },
+   {
+    "nome": "Execução de Eventos",
+    "ch": 70
+   },
+   {
+    "nome": "Práticas Corporais de Lazer",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "025",
+  "nome": "Farmácia",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3251-15 · Técnico em Farmácia",
+  "perfil": "Habilitado(a) a atuar sob supervisão farmacêutica na dispensação, produção e controle de medicamentos e cosméticos. Desenvolve competências para: atender, sob supervisão do farmacêutico, prescrições de medicamentos e cosméticos, interpretando receitas e orientando o cliente; realizar operações farmacotécnicas e manipulação de formas farmacêuticas alopáticas, fitoterápicas, homeopáticas e cosméticas; executar rotinas de compra, armazenamento, controle de estoque e entrega de produtos farmacêuticos e correlatos.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Balconista de Farmácia",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar de Farmácia de Manipulação",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Farmácia",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos de Farmácia",
+    "ch": 100
+   },
+   {
+    "nome": "Química Aplicada",
+    "ch": 70
+   },
+   {
+    "nome": "Redação e Comunicação Técnica",
+    "ch": 60
+   },
+   {
+    "nome": "Informática",
+    "ch": 60
+   },
+   {
+    "nome": "Microbiologia",
+    "ch": 50
+   },
+   {
+    "nome": "Química Geral",
+    "ch": 60
+   },
+   {
+    "nome": "Farmacologia",
+    "ch": 80
+   },
+   {
+    "nome": "Biossegurança",
+    "ch": 50
+   },
+   {
+    "nome": "Produtos Terapêuticos",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão de Estoque",
+    "ch": 60
+   },
+   {
+    "nome": "Controle de Qualidade",
+    "ch": 70
+   },
+   {
+    "nome": "Legislação Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Saúde Coletiva",
+    "ch": 80
+   },
+   {
+    "nome": "Epidemiologia",
+    "ch": 70
+   },
+   {
+    "nome": "Primeiros Socorros",
+    "ch": 80
+   },
+   {
+    "nome": "Bioquímica",
+    "ch": 60
+   },
+   {
+    "nome": "Parasitologia",
+    "ch": 50
+   },
+   {
+    "nome": "Imunologia",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "026",
+  "nome": "Gastronomia",
+  "eixo": "Turismo, Hospitalidade e Lazer",
+  "cargaHoraria": 740,
+  "cargaHorariaTexto": "740 h",
+  "cbo": "CBO 5132-05 · Cozinheiro em Geral",
+  "perfil": "Habilitado(a) a atuar na produção e gestão de serviços gastronômicos. Desenvolve competências para: coordenar a organização e a preparação do ambiente de trabalho da cozinha; monitorar o recebimento, a entrada, a saída e o armazenamento de mercadorias em estoque; supervisionar o pré-preparo e a aplicação de técnicas de corte e cocção em alimentos; preparar e finalizar produções gastronômicas, produzindo fichas técnicas operacionais; colaborar com a elaboração e a revisão de cardápios.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Cozinha",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Cozinheiro",
+    "ch": 240
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Gastronomia",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Ambiente de Trabalho da Cozinha",
+    "ch": 60
+   },
+   {
+    "nome": "Segurança Alimentar",
+    "ch": 60
+   },
+   {
+    "nome": "Técnicas de Preparação de Alimentos I",
+    "ch": 50
+   },
+   {
+    "nome": "Nutrição Aplicada",
+    "ch": 70
+   },
+   {
+    "nome": "Gestão de Estoque",
+    "ch": 60
+   },
+   {
+    "nome": "Biossegurança",
+    "ch": 50
+   },
+   {
+    "nome": "Boas Práticas de Manipulação de Alimentos",
+    "ch": 40
+   },
+   {
+    "nome": "Planejamento de Cardápio",
+    "ch": 50
+   },
+   {
+    "nome": "Café da Manhã e Lanches",
+    "ch": 50
+   },
+   {
+    "nome": "Empreendedorismo",
+    "ch": 50
+   },
+   {
+    "nome": "Bebidas",
+    "ch": 70
+   },
+   {
+    "nome": "Técnicas de Preparação de Alimentos II",
+    "ch": 70
+   },
+   {
+    "nome": "Cozinha Internacional",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "027",
+  "nome": "Gerência em Saúde",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "Ocupação conforme o Catálogo Nacional de Cursos Técnicos (CNCT)",
+  "perfil": "Habilitado(a) a atuar na gestão de unidades, serviços e sistemas de saúde. Desenvolve competências para: contribuir na elaboração do plano de saúde no âmbito municipal e estadual e na concepção da estrutura organizacional dos serviços de saúde; gerenciar serviços e unidades de saúde e seus processos de trabalho; operar princípios orçamentários e o fluxo de financiamento da saúde, realizando estudos de custos e viabilidade financeira.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Administrativo",
+    "ch": 270
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Gestão em Saúde",
+    "ch": 280
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Gerência em Saúde",
+    "ch": 250
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos de Gestão",
+    "ch": 40
+   },
+   {
+    "nome": "Matemática I",
+    "ch": 30
+   },
+   {
+    "nome": "Gestão em Saúde I",
+    "ch": 60
+   },
+   {
+    "nome": "Legislação Aplicada I",
+    "ch": 50
+   },
+   {
+    "nome": "Gestão de Arquivos",
+    "ch": 40
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Contabilidade Aplicada",
+    "ch": 40
+   },
+   {
+    "nome": "Matemática II",
+    "ch": 50
+   },
+   {
+    "nome": "Legislação II",
+    "ch": 50
+   },
+   {
+    "nome": "Modelos de Atenção à Saúde",
+    "ch": 50
+   },
+   {
+    "nome": "Gestão de Contratos",
+    "ch": 50
+   },
+   {
+    "nome": "Planejamento e Organização",
+    "ch": 40
+   },
+   {
+    "nome": "Gestão Financeira",
+    "ch": 50
+   },
+   {
+    "nome": "Contratos e Auditória",
+    "ch": 50
+   },
+   {
+    "nome": "Gestão de Material e Patrimônio",
+    "ch": 50
+   },
+   {
+    "nome": "Qualidade em Serviços",
+    "ch": 40
+   },
+   {
+    "nome": "Gestão Estratégica em Saúde",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "028",
+  "nome": "Guia de Turismo",
+  "eixo": "Turismo, Hospitalidade e Lazer",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 5114-05 · Guia de Turismo",
+  "perfil": "Habilitado(a) a atuar na condução e orientação de visitantes em roteiros turísticos. Desenvolve competências para: planejar e organizar a execução de roteiros e itinerários turísticos; conduzir e orientar visitantes na realização de traslados, passeios, visitas e viagens; prestar informações turísticas no contexto local, regional e nacional; intermediar as relações entre visitantes, comunidade e prestadores de serviços turísticos.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar em Turismo",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar de Guiamento Turístico Regional",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Guia de Turismo",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Comunicação e Expressão",
+    "ch": 60
+   },
+   {
+    "nome": "Informática",
+    "ch": 60
+   },
+   {
+    "nome": "Matemática",
+    "ch": 50
+   },
+   {
+    "nome": "Fundamentos do Turismo",
+    "ch": 70
+   },
+   {
+    "nome": "Cultura Popular",
+    "ch": 60
+   },
+   {
+    "nome": "Inglês",
+    "ch": 50
+   },
+   {
+    "nome": "Transportes e Meios de Hospedagem",
+    "ch": 60
+   },
+   {
+    "nome": "Espanhol",
+    "ch": 40
+   },
+   {
+    "nome": "Teoria do Guiamento Regional",
+    "ch": 50
+   },
+   {
+    "nome": "Animação Turística",
+    "ch": 50
+   },
+   {
+    "nome": "Turismo e Hospitalidade",
+    "ch": 50
+   },
+   {
+    "nome": "Etiqueta e Comportamento Social",
+    "ch": 70
+   },
+   {
+    "nome": "Turismo e Meio Ambiente",
+    "ch": 70
+   },
+   {
+    "nome": "Relações Interpessoais e Diversidade",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "029",
+  "nome": "Informática para Internet",
+  "eixo": "Informação e Comunicação",
+  "cargaHoraria": 1000,
+  "cargaHorariaTexto": "1.000 h",
+  "cbo": "CBO 3171-10 · Desenvolvedor de Sistemas de Tecnologia da Informação",
+  "perfil": "Habilitado(a) a atuar no desenvolvimento e na manutenção de aplicações Web e móveis. Desenvolve competências para: planejar e documentar aplicações para Web e dispositivos móveis; desenvolver e organizar elementos estruturais e visuais de aplicações para Web e dispositivos móveis; estruturar e implementar banco de dados para aplicações Web; codificar, publicar e testar aplicações para Web e dispositivos móveis; monitorar projetos de aplicações para Web e dispositivos móveis.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Assistente de Desenvolvimento de Sistemas",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Desenhista de Produtos Gráficos Web (Web Design)",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Informática para Internet",
+    "ch": 300
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Desenvolvimento de Projetos",
+    "ch": 60
+   },
+   {
+    "nome": "Sistema Operacionais",
+    "ch": 60
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 40
+   },
+   {
+    "nome": "Lógica de Programação",
+    "ch": 60
+   },
+   {
+    "nome": "Matemática Aplicada",
+    "ch": 40
+   },
+   {
+    "nome": "Bancos de Dados",
+    "ch": 60
+   },
+   {
+    "nome": "Programação I",
+    "ch": 80
+   },
+   {
+    "nome": "Redes",
+    "ch": 50
+   },
+   {
+    "nome": "Programação II",
+    "ch": 60
+   },
+   {
+    "nome": "Designer Gráfico",
+    "ch": 60
+   },
+   {
+    "nome": "Hardware e Montagem e Manutenção de Computadores",
+    "ch": 60
+   },
+   {
+    "nome": "Aplicações Web I",
+    "ch": 70
+   },
+   {
+    "nome": "Ergonomia e Acessibilidade",
+    "ch": 40
+   },
+   {
+    "nome": "Aplicações Web II",
+    "ch": 90
+   },
+   {
+    "nome": "Segurança de Sistema de Internet",
+    "ch": 60
+   },
+   {
+    "nome": "Gestão de Sites",
+    "ch": 40
+   },
+   {
+    "nome": "Marketing Aplicado",
+    "ch": 40
+   },
+   {
+    "nome": "Empreendedorismo",
+    "ch": 30
+   }
+  ]
+ },
+ {
+  "id": "030",
+  "nome": "Logística",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3911-25 · Técnico de Planejamento de Produção",
+  "perfil": "Habilitado(a) a atuar no planejamento, na operacionalização e no controle da cadeia produtiva. Desenvolve competências para: auxiliar no planejamento, na operacionalização e no controle da cadeia produtiva e seu fluxo logístico; executar procedimentos relacionados a suprimentos, produção, recebimento, armazenagem e distribuição de produtos; identificar agentes da cadeia de suprimentos e suas interações; elaborar relatórios operacionais para tomada de decisões.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Administrativo",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Logística",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Logística",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos de Gestão",
+    "ch": 100
+   },
+   {
+    "nome": "Matemática Aplicada",
+    "ch": 70
+   },
+   {
+    "nome": "Redação e Comunicação Técnica",
+    "ch": 60
+   },
+   {
+    "nome": "Informática",
+    "ch": 60
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 50
+   },
+   {
+    "nome": "Relações Humanas no Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Logística I",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão de Transportes e Movimento",
+    "ch": 50
+   },
+   {
+    "nome": "Legislação e Tributação Aplicada a Logística",
+    "ch": 80
+   },
+   {
+    "nome": "Custos Logísticos",
+    "ch": 60
+   },
+   {
+    "nome": "Sistemas Logísticos",
+    "ch": 70
+   },
+   {
+    "nome": "Produção, Armazenagem e Estoque",
+    "ch": 60
+   },
+   {
+    "nome": "Logística II",
+    "ch": 80
+   },
+   {
+    "nome": "Tecnologias em Logística",
+    "ch": 70
+   },
+   {
+    "nome": "Qualidade e Inovação",
+    "ch": 80
+   },
+   {
+    "nome": "Importação e Exportação",
+    "ch": 60
+   },
+   {
+    "nome": "Logística Reversa",
+    "ch": 50
+   },
+   {
+    "nome": "Gerenciamento e Economia de Sistemas Logísticos",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "031",
+  "nome": "Manutenção de Máquinas Industriais",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 9113-05 · Mecânico de Manutenção de Máquinas, em geral",
+  "perfil": "Habilitado(a) a atuar na manutenção de máquinas e equipamentos industriais. Desenvolve competências para: planejar, controlar e executar atividades de manutenção mecânica nos níveis preventivo, preditivo e corretivo; realizar a confecção de peças e componentes mecânicos para manutenção de máquinas e equipamentos; desenvolver projetos dedicados à manutenção mecânica; atuar na manutenção de sistemas automatizados de máquinas e equipamentos industriais.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Mecânico de Máquinas Industriais",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar Técnico em Manutenção Industrial",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Manutenção de Máquinas Industriais",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Máquinas e Equipamentos",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 80
+   },
+   {
+    "nome": "Mecânica",
+    "ch": 80
+   },
+   {
+    "nome": "Eletricidade",
+    "ch": 80
+   },
+   {
+    "nome": "Eletrônica Analógica",
+    "ch": 80
+   },
+   {
+    "nome": "Desenho Assistido por Computador",
+    "ch": 60
+   },
+   {
+    "nome": "Eletrônica Digital",
+    "ch": 70
+   },
+   {
+    "nome": "Manutenção Industrial I",
+    "ch": 80
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 50
+   },
+   {
+    "nome": "Sustentabilidade Ambiental",
+    "ch": 70
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 70
+   },
+   {
+    "nome": "Manutenção Industrial II",
+    "ch": 80
+   },
+   {
+    "nome": "Automação Industrial",
+    "ch": 80
+   },
+   {
+    "nome": "Soldagem de Manutenção",
+    "ch": 80
+   },
+   {
+    "nome": "Processos de Fabricação",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão de Equipamentos Industriais",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "032",
+  "nome": "Manutenção de Máquinas Navais",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3143-15 · Técnico Mecânico Naval",
+  "perfil": "Habilitado(a) a atuar diretamente no planejamento, controle e execução de tarefas de manutenção de máquinas e equipamentos navais. Desenvolve competências para: planejar, controlar e executar tarefas de manutenção e instalação de máquinas navais, equipamentos eletro-hidráulicos e de refrigeração, motores de combustão interna, turbinas a gás e caldeiras de navios; elaborar documentação técnica de atividades operacionais relacionadas à manutenção naval.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Técnico em Metrologia e Fundamentos Navais",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Mecânico de Manutenção de Motores e Equipamentos Navais",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Manutenção de Máquinas Navais",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Comunicação e Expressão",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 80
+   },
+   {
+    "nome": "Matemática Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Teoria de Embarcações",
+    "ch": 80
+   },
+   {
+    "nome": "Metrologia Dimensional",
+    "ch": 80
+   },
+   {
+    "nome": "Higiene e Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Eletrotécnica",
+    "ch": 70
+   },
+   {
+    "nome": "Ciência dos Materiais",
+    "ch": 80
+   },
+   {
+    "nome": "Máquinas e Equipamentos",
+    "ch": 50
+   },
+   {
+    "nome": "Mecânica",
+    "ch": 70
+   },
+   {
+    "nome": "Instalações de Máquinas Marítimas",
+    "ch": 70
+   },
+   {
+    "nome": "Desenho Aplicado",
+    "ch": 80
+   },
+   {
+    "nome": "Estruturas Navais",
+    "ch": 80
+   },
+   {
+    "nome": "Tecnologia de Soldagem",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas de Máquinas Navais",
+    "ch": 80
+   },
+   {
+    "nome": "Projeto de Construção Naval",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "033",
+  "nome": "Manutenção de Máquinas Pesadas",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 9131-05 · Mecânico de Manutenção de Aparelhos de Levantamento",
+  "perfil": "Habilitado(a) a planejar, controlar e executar atividades relativas à manutenção de máquinas pesadas automotoras sobre pneus e esteiras. Desenvolve competências para: planejar, controlar e executar atividades relativas à manutenção de máquinas pesadas sobre pneus e esteiras; realizar inspeção, atualização tecnológica e elaboração de planos de manutenção e projetos em máquinas pesadas.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Ajustador Mecânico",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Mecânico de Transmissão de Veículos Rodoviários Pesados",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Manutenção de Máquinas Pesadas",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Mecânica",
+    "ch": 80
+   },
+   {
+    "nome": "Eletricidade",
+    "ch": 80
+   },
+   {
+    "nome": "Motores Diesel",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas de Veículos e Máquinas Pesadas I",
+    "ch": 80
+   },
+   {
+    "nome": "Elementos de Máquinas",
+    "ch": 80
+   },
+   {
+    "nome": "Lubrificação",
+    "ch": 60
+   },
+   {
+    "nome": "Câmbio e Transmissão",
+    "ch": 70
+   },
+   {
+    "nome": "Sistemas de Veículos e Máquinas Pesadas II",
+    "ch": 80
+   },
+   {
+    "nome": "Refrigeração Mecânica",
+    "ch": 50
+   },
+   {
+    "nome": "Hidráulica e Pneumática",
+    "ch": 70
+   },
+   {
+    "nome": "Metalmecânica Aplicada",
+    "ch": 70
+   },
+   {
+    "nome": "Soldagem de Manutenção",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas de Veículos e Máquinas Pesadas III",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas Eletrônicos",
+    "ch": 80
+   },
+   {
+    "nome": "Recuperação de Componentes Mecânicos",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão de Máquinas",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "034",
+  "nome": "Marketing",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3541-40 · Técnico em Atendimento e Vendas",
+  "perfil": "Habilitado(a) a atuar na área comercial e de negócios das organizações. Desenvolve competências para: projetar e implementar planos de marketing; realizar análises de vendas, preços e produtos; desenvolver projetos de comunicação, fidelização de clientes e relacionamento com fornecedores e outras entidades; desenvolver, implementar e gerenciar estratégias de marketing digital; operacionalizar a apresentação de serviços e produtos no ponto de venda; elaborar estudos de mercado.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Administrativo",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Vendas",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Marketing",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Português Instrumental",
+    "ch": 60
+   },
+   {
+    "nome": "Informática",
+    "ch": 60
+   },
+   {
+    "nome": "Matemática",
+    "ch": 50
+   },
+   {
+    "nome": "Organização Empresarial",
+    "ch": 70
+   },
+   {
+    "nome": "Marketing I",
+    "ch": 60
+   },
+   {
+    "nome": "Comportamento do Consumidor",
+    "ch": 50
+   },
+   {
+    "nome": "Marketing II",
+    "ch": 60
+   },
+   {
+    "nome": "Responsabilidade Social e Ambiental",
+    "ch": 40
+   },
+   {
+    "nome": "Economia e Mercado",
+    "ch": 50
+   },
+   {
+    "nome": "Pesquisa de Mercado",
+    "ch": 50
+   },
+   {
+    "nome": "Vendas",
+    "ch": 50
+   },
+   {
+    "nome": "Mídias e Comunicação",
+    "ch": 70
+   },
+   {
+    "nome": "Marketing Digital",
+    "ch": 70
+   },
+   {
+    "nome": "Propaganda e Publicidade",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "035",
+  "nome": "Meio Ambiente",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3115-05 · Técnico em Controle de Meio Ambiente",
+  "perfil": "Habilitado(a) a atuar na gestão, no monitoramento e na preservação de recursos ambientais. Desenvolve competências para: coletar, armazenar e interpretar informações, dados e documentações ambientais; auxiliar na elaboração e análise de projetos, relatórios e estudos ambientais; propor medidas para a minimização de impactos e recuperação de ambientes degradados; executar sistemas de gestão ambiental e organizar programas de educação ambiental.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Agente Ambiental",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Agente de Gestão de Resíduos Sólidos",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Meio Ambiente",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Redação Técnica",
+    "ch": 40
+   },
+   {
+    "nome": "Psicologia do Trabalho",
+    "ch": 40
+   },
+   {
+    "nome": "Elementos de Matemática",
+    "ch": 40
+   },
+   {
+    "nome": "Microbiologia",
+    "ch": 100
+   },
+   {
+    "nome": "Legislação Ambiental I",
+    "ch": 80
+   },
+   {
+    "nome": "Processo de Conservação I",
+    "ch": 100
+   },
+   {
+    "nome": "Processo de Conservação II",
+    "ch": 80
+   },
+   {
+    "nome": "Legislação Ambiental II",
+    "ch": 120
+   },
+   {
+    "nome": "Educação Ambiental I",
+    "ch": 80
+   },
+   {
+    "nome": "Saneamento Ambiental I",
+    "ch": 40
+   },
+   {
+    "nome": "Técnicas de Controle de Poluição I",
+    "ch": 40
+   },
+   {
+    "nome": "Gestão Ambiental I",
+    "ch": 40
+   },
+   {
+    "nome": "Educação Ambiental II",
+    "ch": 80
+   },
+   {
+    "nome": "Técnicas de Controle de Poluição II",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão Ambiental II",
+    "ch": 80
+   },
+   {
+    "nome": "Turismo Ecológico",
+    "ch": 80
+   },
+   {
+    "nome": "Saneamento Ambiental II",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "036",
+  "nome": "Metalurgia",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3146-20 · Técnico de Planejamento da Indústria Metalúrgica Soldagem",
+  "perfil": "Habilitado(a) a atuar na obtenção e transformação de materiais ferrosos e não ferrosos. Desenvolve competências para: realizar a gestão das etapas de obtenção e transformação de materiais ferrosos e não ferrosos; elaborar ensaios e análises químicas dos metais e suas ligas, respeitando normas de qualidade, saúde, segurança e meio ambiente; controlar a execução dos processos metalúrgicos de transformação térmica e mecânica dos materiais.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Técnico em Materiais Metálicos",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Operador de Revérbero",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Metalurgia",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Física Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Mecânica dos Metais",
+    "ch": 80
+   },
+   {
+    "nome": "Metais Não Ferrosos",
+    "ch": 80
+   },
+   {
+    "nome": "Tratamento Térmico",
+    "ch": 80
+   },
+   {
+    "nome": "Resistência dos Matérias",
+    "ch": 80
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Fundição",
+    "ch": 70
+   },
+   {
+    "nome": "Siderurgia",
+    "ch": 80
+   },
+   {
+    "nome": "Metrologia",
+    "ch": 50
+   },
+   {
+    "nome": "Soldagem I",
+    "ch": 70
+   },
+   {
+    "nome": "Caldeiraria",
+    "ch": 70
+   },
+   {
+    "nome": "Soldagem II",
+    "ch": 80
+   },
+   {
+    "nome": "Tecnologia dos Processos de Conformação Mecânica",
+    "ch": 80
+   },
+   {
+    "nome": "Tratamento de Minérios",
+    "ch": 80
+   },
+   {
+    "nome": "Hidrometalurgia",
+    "ch": 80
+   },
+   {
+    "nome": "Metalurgia em Pó",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "037",
+  "nome": "Mineração",
+  "eixo": "Recursos Naturais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3163-05 · Técnico de Mineração",
+  "perfil": "Habilitado(a) a atuar na prospecção, extração e produção de recursos minerais. Desenvolve competências para: realizar atividades de prospecção, avaliação técnica e econômica, planejamento, extração e produção de recursos naturais; elaborar orçamentos, laudos, pareceres, relatórios e projetos, inclusive de incorporação de novas tecnologias; realizar levantamento topográfico, sensoriamento remoto e geoprocessamento, conforme sua formação.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Técnico em Geologia e Prospecção Mineral",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Supervisor de Apoio Operacional na Mineração",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Mineração",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Geologia Geral",
+    "ch": 60
+   },
+   {
+    "nome": "Introdução a Mineração",
+    "ch": 60
+   },
+   {
+    "nome": "Mineralogia Macroscópica",
+    "ch": 50
+   },
+   {
+    "nome": "Mineração no Brasil e no Pará",
+    "ch": 50
+   },
+   {
+    "nome": "Petrografia de Rochas",
+    "ch": 50
+   },
+   {
+    "nome": "Gênese de Depósitos Minerais",
+    "ch": 60
+   },
+   {
+    "nome": "Pesquisa e Prospecção Mineral",
+    "ch": 70
+   },
+   {
+    "nome": "Química Aplicada a Mineração",
+    "ch": 50
+   },
+   {
+    "nome": "Topografia",
+    "ch": 40
+   },
+   {
+    "nome": "Princípios de Fotogeologia e Sensoriamento Remoto",
+    "ch": 40
+   },
+   {
+    "nome": "Geoprocessamento",
+    "ch": 40
+   },
+   {
+    "nome": "Perfuração e Desmonte de Rochas",
+    "ch": 50
+   },
+   {
+    "nome": "Planejamento de Lavra",
+    "ch": 50
+   },
+   {
+    "nome": "Métodos de Lavra",
+    "ch": 60
+   },
+   {
+    "nome": "Instalações de Minas",
+    "ch": 70
+   },
+   {
+    "nome": "Meio Ambiente e Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Tratamento de Minérios",
+    "ch": 70
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 40
+   },
+   {
+    "nome": "Hidrometalurgia e Processos Metalúrgicos",
+    "ch": 60
+   },
+   {
+    "nome": "Informática Aplicada e Gerenciamento de Banco de Dados",
+    "ch": 50
+   },
+   {
+    "nome": "Métodos de Recuperação Ambiental na Mineração",
+    "ch": 60
+   },
+   {
+    "nome": "Legislação Ambiental na Mineração",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "038",
+  "nome": "Nutrição e Dietética",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3252-10 · Técnico em Nutrição",
+  "perfil": "Habilitado(a) a atuar, sob supervisão de profissionais de nível superior, no apoio a atividades de nutrição e produção de refeições. Desenvolve competências para: desenvolver atividades de educação alimentar e nutricional para prevenção de carências nutricionais e doenças crônicas; realizar coleta de dados, incluindo dados antropométricos, para subsidiar a avaliação nutricional realizada pelo nutricionista; monitorar dietas de rotina sobre prescrição dietética.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Lactarista",
+    "ch": 370
+   },
+   {
+    "area": "II",
+    "nome": "Copeiro Hospitalar",
+    "ch": 440
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Nutrição e Dietética",
+    "ch": 390
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Microbiologia de Alimentos",
+    "ch": 50
+   },
+   {
+    "nome": "Legislação Aplicada Serviços de Alimentos",
+    "ch": 60
+   },
+   {
+    "nome": "Nutrição Humana",
+    "ch": 60
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 60
+   },
+   {
+    "nome": "Saúde e Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Produção de Alimentos e Origem Vegetal e Animal",
+    "ch": 80
+   },
+   {
+    "nome": "Controle de Qualidade",
+    "ch": 70
+   },
+   {
+    "nome": "Planejamento de Cardápios",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão de Cursos e Materiais",
+    "ch": 60
+   },
+   {
+    "nome": "Educação Nutricional",
+    "ch": 60
+   },
+   {
+    "nome": "Psicologia do Comportamento Alimentar",
+    "ch": 60
+   },
+   {
+    "nome": "Unidade de Alimentação e Nutrição",
+    "ch": 50
+   },
+   {
+    "nome": "Gestão de Recursos Humanos",
+    "ch": 60
+   },
+   {
+    "nome": "Dietas Hospitalares",
+    "ch": 80
+   },
+   {
+    "nome": "Técnica Dietética",
+    "ch": 80
+   },
+   {
+    "nome": "Políticas Públicas em Alimentos e Nutrição",
+    "ch": 80
+   },
+   {
+    "nome": "Tecnologia dos Alimentos",
+    "ch": 70
+   },
+   {
+    "nome": "Serviços em Alimentos e Bebidas em Organização de Eventos",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "039",
+  "nome": "Prevenção e Combate a Incêndio",
+  "eixo": "Segurança",
+  "cargaHoraria": 1000,
+  "cargaHorariaTexto": "1.000 h",
+  "cbo": "CBO 5171-10 · Bombeiro Civil",
+  "perfil": "Habilitado(a) a atuar na prevenção de riscos e no atendimento a emergências. Desenvolve competências para: executar atividades de prevenção e controle de incêndios e atendimentos de emergência de resgate técnico; analisar situações de risco à vida e interpretar projetos de proteção contra incêndio; analisar e implementar planos de emergência e elaborar procedimentos de abandono de áreas; realizar atendimentos de primeiros socorros e atendimento pré-hospitalar de emergências médicas.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar em Prevenção e Segurança contra Incêndio",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Bombeiro Civil",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Prevenção e Combate a Incêndio",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Legislação Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Processo de Combustão e Dinâmica do Fogo",
+    "ch": 60
+   },
+   {
+    "nome": "Segurança do Trabalho Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Técnicas de Combate a Incêndio I",
+    "ch": 60
+   },
+   {
+    "nome": "Riscos em Incêndios",
+    "ch": 60
+   },
+   {
+    "nome": "Materiais e Equipamentos",
+    "ch": 50
+   },
+   {
+    "nome": "Técnicas de Combate a Incêndio II",
+    "ch": 70
+   },
+   {
+    "nome": "Primeiros Socorros",
+    "ch": 80
+   },
+   {
+    "nome": "Sustentabilidade Ambiental",
+    "ch": 50
+   },
+   {
+    "nome": "Procedimentos em Emergências",
+    "ch": 50
+   },
+   {
+    "nome": "Gerenciamento dos recursos móveis de combate a incêndio",
+    "ch": 80
+   },
+   {
+    "nome": "Armazenamento e proteção de líquidos combustíveis e inflamáveis",
+    "ch": 80
+   },
+   {
+    "nome": "Sistema de Comando de Incidentes",
+    "ch": 80
+   },
+   {
+    "nome": "Inspeção de segurança contra incêndio e explosão",
+    "ch": 80
+   },
+   {
+    "nome": "Plano de ação de emergência e resgate",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "040",
+  "nome": "Qualidade",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3912-05 · Inspetor de Qualidade",
+  "perfil": "Habilitado(a) a atuar na gestão e no controle da qualidade das organizações. Desenvolve competências para: elaborar manuais, procedimentos, diagnósticos e relatórios de processos de qualidade das organizações; executar auditorias internas da qualidade e acompanhar auditorias externas; identificar inconformidades em serviços, produtos e processos e suas possíveis causas; propor ações corretivas, preventivas e de melhoria contínua; interpretar mecanismos e procedimentos de integridade, controle e auditoria.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Assistente de Controle de Qualidade",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Planejamento e Controle de Produção",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Qualidade",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos da Administração",
+    "ch": 60
+   },
+   {
+    "nome": "Gestão de Pessoas",
+    "ch": 60
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Fundamentos da Qualidade",
+    "ch": 70
+   },
+   {
+    "nome": "Sistemas de Gestão da Qualidade",
+    "ch": 60
+   },
+   {
+    "nome": "Estatística aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Gestão de Projetos",
+    "ch": 60
+   },
+   {
+    "nome": "Economia e Mercado",
+    "ch": 40
+   },
+   {
+    "nome": "Ferramentas da Qualidade",
+    "ch": 50
+   },
+   {
+    "nome": "Gestão da produção e operações",
+    "ch": 50
+   },
+   {
+    "nome": "Qualidade e Produtividade",
+    "ch": 50
+   },
+   {
+    "nome": "Auditoria da Qualidade",
+    "ch": 70
+   },
+   {
+    "nome": "Custos da Qualidade",
+    "ch": 70
+   },
+   {
+    "nome": "Gestão e Melhoria de Processos",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "041",
+  "nome": "Recursos Humanos",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3513-15 · Agente de Recrutamento e Seleção",
+  "perfil": "Habilitado(a) a atuar na gestão de pessoas e nas rotinas administrativas ligadas à relação de emprego. Desenvolve competências para: organizar a rotina diária dos processos de gestão de pessoas e a documentação da área de recursos humanos; processar cálculos de folha de pagamento e registrar informações governamentais, de fiscalização e de auditoria interna; organizar e realizar ações de recrutamento e seleção, treinamento e retenção de talentos.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Assistente de Pessoal",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Recursos Humanos",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Recursos Humanos",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Legislação Trabalhista",
+    "ch": 60
+   },
+   {
+    "nome": "Organização Empresarial",
+    "ch": 60
+   },
+   {
+    "nome": "Redação Oficial",
+    "ch": 50
+   },
+   {
+    "nome": "Cálculos Trabalhistas",
+    "ch": 70
+   },
+   {
+    "nome": "Recursos Humanos I",
+    "ch": 60
+   },
+   {
+    "nome": "Recrutamento e Seleção",
+    "ch": 50
+   },
+   {
+    "nome": "Recursos Humanos II",
+    "ch": 60
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 40
+   },
+   {
+    "nome": "Remuneração e Cargos",
+    "ch": 50
+   },
+   {
+    "nome": "Qualidade de Vida no Trabalho",
+    "ch": 50
+   },
+   {
+    "nome": "Treinamento",
+    "ch": 50
+   },
+   {
+    "nome": "Recursos Humanos III",
+    "ch": 70
+   },
+   {
+    "nome": "Psicologia Aplicada",
+    "ch": 70
+   },
+   {
+    "nome": "Gestão de Pessoas",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "042",
+  "nome": "Rede de Computadores",
+  "eixo": "Informação e Comunicação",
+  "cargaHoraria": 1000,
+  "cargaHorariaTexto": "1.000 h",
+  "cbo": "CBO 3132-20 · Técnico em Manutenção de Equipamentos de Informática",
+  "perfil": "Habilitado(a) a instalar, configurar e administrar sistemas de redes computacionais. Desenvolve competências para: instalar, configurar e operar sistemas de redes, incluindo cabeamento de redes industriais e comerciais; configurar e dimensionar protocolos de comunicação entre equipamentos computacionais e de controle industrial/comercial; monitorar o ambiente de rede, identificar desvios e executar rotinas de administração de TI.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Assistente de Operação de Redes de Computadores",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Implantação e Administração de Infraestrutura de Redes de Computadores",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Redes de Computadores",
+    "ch": 300
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Informática – Hardware",
+    "ch": 80
+   },
+   {
+    "nome": "Informática – Software",
+    "ch": 80
+   },
+   {
+    "nome": "Redes de Computadores I",
+    "ch": 80
+   },
+   {
+    "nome": "Programação I",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas Operacionais I",
+    "ch": 80
+   },
+   {
+    "nome": "Redes de Computadores II",
+    "ch": 60
+   },
+   {
+    "nome": "Segurança em Redes I",
+    "ch": 60
+   },
+   {
+    "nome": "Programação II",
+    "ch": 80
+   },
+   {
+    "nome": "Configuração de Computadores",
+    "ch": 50
+   },
+   {
+    "nome": "Sistemas Operacionais II",
+    "ch": 50
+   },
+   {
+    "nome": "Programação III",
+    "ch": 60
+   },
+   {
+    "nome": "Redes de Computadores III",
+    "ch": 60
+   },
+   {
+    "nome": "Segurança em Redes II",
+    "ch": 60
+   },
+   {
+    "nome": "Banco de Dados",
+    "ch": 60
+   },
+   {
+    "nome": "Gestão de Redes",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "043",
+  "nome": "Refrigeração e Climatização",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 7257-05 · Mecânico de Refrigeração",
+  "perfil": "Habilitado(a) a planejar, controlar e executar a instalação e manutenção de sistemas de refrigeração e climatização. Desenvolve competências para: planejar, controlar e executar a instalação e manutenção de equipamentos de refrigeração e climatização residencial, comercial e industrial; seguir a legislação vigente e as normas técnicas, ambientais e de saúde e segurança no trabalho; avaliar e dimensionar máquinas e equipamentos para projetos de instalação de refrigeração e climatização.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Instalador de Refrigeração e Climatização Doméstica",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Mecânico em Refrigeração Comercial",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Refrigeração e Climatização",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Informática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Desenho Técnico",
+    "ch": 60
+   },
+   {
+    "nome": "Matemática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Redação Técnica",
+    "ch": 40
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 50
+   },
+   {
+    "nome": "Termodinâmica",
+    "ch": 70
+   },
+   {
+    "nome": "Refrigeração e Climatização I",
+    "ch": 80
+   },
+   {
+    "nome": "Mecânica dos Fluidos",
+    "ch": 60
+   },
+   {
+    "nome": "Eletricidade",
+    "ch": 70
+   },
+   {
+    "nome": "Meio Ambiente",
+    "ch": 60
+   },
+   {
+    "nome": "Eletrônica",
+    "ch": 70
+   },
+   {
+    "nome": "Refrigeração e Climatização II",
+    "ch": 80
+   },
+   {
+    "nome": "Refrigeração Comercial e Residencial",
+    "ch": 60
+   },
+   {
+    "nome": "Refrigeração Automotiva",
+    "ch": 100
+   },
+   {
+    "nome": "Gestão da Qualidade",
+    "ch": 60
+   },
+   {
+    "nome": "Refrigeração Industrial",
+    "ch": 100
+   },
+   {
+    "nome": "Refrigeração e Climatização",
+    "ch": 100
+   },
+   {
+    "nome": "Empreendedorismo",
+    "ch": 40
+   }
+  ]
+ },
+ {
+  "id": "044",
+  "nome": "Secretaria Escolar",
+  "eixo": "Desenvolvimento Educacional e Social",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3515-05 · Técnico em Secretariado",
+  "perfil": "Habilitado(a) a assessorar a gestão escolar nas rotinas administrativas e pedagógicas. Desenvolve competências para: assessorar gestores escolares aplicando técnicas secretariais em atividades administrativas, financeiras e pedagógicas; administrar, organizar e preservar informações e documentos da instituição, do corpo docente e discente, físicos e digitais; gerar e elaborar documentos da vida acadêmica dos alunos — matrícula, transferências, frequência e histórico escolar — conforme a legislação vigente.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Administrativo",
+    "ch": 380
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar de Secretaria Escolar",
+    "ch": 390
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Secretaria Escolar",
+    "ch": 430
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos de Gestão",
+    "ch": 50
+   },
+   {
+    "nome": "Redação Técnica",
+    "ch": 50
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 60
+   },
+   {
+    "nome": "Qualidade em Serviços",
+    "ch": 50
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Organização Escolar",
+    "ch": 40
+   },
+   {
+    "nome": "Inglês instrumental",
+    "ch": 40
+   },
+   {
+    "nome": "Atendimento ao Público",
+    "ch": 40
+   },
+   {
+    "nome": "Registros Escolares",
+    "ch": 70
+   },
+   {
+    "nome": "Legislação Educacional",
+    "ch": 70
+   },
+   {
+    "nome": "Arquivologia",
+    "ch": 70
+   },
+   {
+    "nome": "Técnicas de Secretaria Escolar",
+    "ch": 70
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 60
+   },
+   {
+    "nome": "Tecnologia no Apoio Educacional",
+    "ch": 50
+   },
+   {
+    "nome": "Estatística Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Políticas Públicas Educacionais",
+    "ch": 60
+   },
+   {
+    "nome": "Administração de Materiais",
+    "ch": 60
+   },
+   {
+    "nome": "Processos Administrativos",
+    "ch": 60
+   },
+   {
+    "nome": "Contabilidade Escolar",
+    "ch": 70
+   },
+   {
+    "nome": "Gestão Escolar",
+    "ch": 70
+   },
+   {
+    "nome": "Teoria e Prática da Inspeção Escolar",
+    "ch": 50
+   }
+  ]
+ },
+ {
+  "id": "045",
+  "nome": "Segurança do Trabalho",
+  "eixo": "Segurança",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3516-05 · Técnico em Segurança do Trabalho",
+  "perfil": "Habilitado(a) a atuar diretamente na prevenção de acidentes e doenças ocupacionais em diversos segmentos industriais e corporativos. Desenvolve competências para: elaborar e implementar políticas de saúde e segurança no trabalho, identificando riscos e propondo ações preventivas; investigar e analisar acidentes de trabalho, recomendando medidas de controle e prevenção eficazes; identificar e avaliar fatores de risco ambientais (agentes físicos, químicos e biológicos) nos ambientes laborais.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Agente de Observação de Segurança",
+    "ch": 520
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar Técnico em Segurança do Trabalho",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Segurança do Trabalho",
+    "ch": 280
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Redação",
+    "ch": 20
+   },
+   {
+    "nome": "Noções de Informática",
+    "ch": 30
+   },
+   {
+    "nome": "Trabalho e Profissões",
+    "ch": 15
+   },
+   {
+    "nome": "Primeiros Socorros",
+    "ch": 45
+   },
+   {
+    "nome": "Psicologia do Trabalho",
+    "ch": 50
+   },
+   {
+    "nome": "Normas de Segurança do Trabalho",
+    "ch": 90
+   },
+   {
+    "nome": "Gestão Ambiental e Responsabilidade Social",
+    "ch": 60
+   },
+   {
+    "nome": "Fundamentos em Saúde e Segurança do Trabalho",
+    "ch": 90
+   },
+   {
+    "nome": "Brigada de Incêndio- Prevenções de Incêndios e Explosões",
+    "ch": 80
+   },
+   {
+    "nome": "Desenho Técnico",
+    "ch": 40
+   },
+   {
+    "nome": "Controle de Risco e Sinistro",
+    "ch": 100
+   },
+   {
+    "nome": "Higiene e Controle de Doenças",
+    "ch": 90
+   },
+   {
+    "nome": "Fundamentos de Gestão Ambiental",
+    "ch": 60
+   },
+   {
+    "nome": "Estatística Aplicada",
+    "ch": 40
+   },
+   {
+    "nome": "Ergonomia",
+    "ch": 70
+   },
+   {
+    "nome": "Gestão de Higiene e Segurança do Trabalho",
+    "ch": 40
+   },
+   {
+    "nome": "Segurança na Atividade de Mineração",
+    "ch": 70
+   },
+   {
+    "nome": "Segurança do Trabalho em Eletricidade",
+    "ch": 70
+   },
+   {
+    "nome": "Segurança do Trabalho na Construção Civil",
+    "ch": 70
+   },
+   {
+    "nome": "Segurança do Trabalho em Mecânica",
+    "ch": 70
+   }
+  ]
+ },
+ {
+  "id": "046",
+  "nome": "Serviços Jurídicos",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3514-30 · Auxiliar de Serviços Jurídicos",
+  "perfil": "Habilitado(a) a prestar suporte técnico-administrativo a profissionais da área jurídica. Desenvolve competências para: executar atividades administrativas de planejamento, organização, direção e controle em rotinas de escritórios de advocacia e departamentos jurídicos; prestar suporte e apoio técnico-administrativo a profissionais da área jurídica; acompanhar, gerenciar e arquivar documentos e processos de natureza jurídica; prestar atendimento receptivo ao público.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Administrativo Jurídico",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Atendente de Judiciário",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Serviços Jurídicos",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Fundamentos de Direito",
+    "ch": 60
+   },
+   {
+    "nome": "Arquivologia",
+    "ch": 60
+   },
+   {
+    "nome": "Redação Oficial",
+    "ch": 50
+   },
+   {
+    "nome": "Direito Administrativo",
+    "ch": 70
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Direito do Consumidor",
+    "ch": 50
+   },
+   {
+    "nome": "Teoria Geral do Processo",
+    "ch": 60
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 40
+   },
+   {
+    "nome": "Direito Penal",
+    "ch": 50
+   },
+   {
+    "nome": "Direito Trabalhista",
+    "ch": 50
+   },
+   {
+    "nome": "Direito Civil",
+    "ch": 50
+   },
+   {
+    "nome": "Rotinas Processuais Penais",
+    "ch": 70
+   },
+   {
+    "nome": "Rotinas Processuais Trabalhistas",
+    "ch": 70
+   },
+   {
+    "nome": "Direito Constitucional",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "047",
+  "nome": "Sistema de Energia Renovável",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 8611-05 · Eletrotécnico Produção de Energia) (313110 | Operador de Instalação de Produção de Energia Elétrica",
+  "perfil": "Habilitado(a) a planejar, instalar e operar sistemas de geração de energia a partir de fontes renováveis. Desenvolve competências para: planejar, controlar e executar projetos de instalação, operação, montagem e manutenção de sistemas de geração, transmissão e distribuição de energia elétrica de fontes renováveis; coordenar atividades de utilização e conservação de energia e de fontes alternativas, como energia eólica, solar e hidráulica.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Técnico em Eletricidade",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar Técnico em Energias Renováveis",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Sistema de Energia Renovável",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Legislação Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 80
+   },
+   {
+    "nome": "Matemática",
+    "ch": 80
+   },
+   {
+    "nome": "Física",
+    "ch": 80
+   },
+   {
+    "nome": "Eletricidade",
+    "ch": 80
+   },
+   {
+    "nome": "Química",
+    "ch": 60
+   },
+   {
+    "nome": "Eletrônica",
+    "ch": 70
+   },
+   {
+    "nome": "Energias Renováveis",
+    "ch": 80
+   },
+   {
+    "nome": "Inglês Instrumental",
+    "ch": 50
+   },
+   {
+    "nome": "Sustentabilidade Ambiental",
+    "ch": 70
+   },
+   {
+    "nome": "Desenho Assistido por Computador",
+    "ch": 70
+   },
+   {
+    "nome": "Energia Solar e Térmica",
+    "ch": 80
+   },
+   {
+    "nome": "Energia Fotovoltaica",
+    "ch": 80
+   },
+   {
+    "nome": "Manutenção em Sistemas de Energia",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão do Projeto de Instalação",
+    "ch": 80
+   },
+   {
+    "nome": "Energia Eólica e Hidráulica",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "048",
+  "nome": "Soldagem",
+  "eixo": "Controle e Processos Industriais",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 7243-05 · Técnico de Planejamento da Indústria Metalúrgica Soldagem) (314620 | Brasador",
+  "perfil": "Habilitado(a) a planejar, executar e supervisionar processos de soldagem em estruturas metálicas e tubulações industriais. Desenvolve competências para: planejar e coordenar a execução de atividades de soldagem em estruturas metálicas e tubulações industriais, respeitando normas técnicas, de qualidade, saúde, segurança e meio ambiente; elaborar ensaios destrutivos e não destrutivos em produtos soldados; selecionar processos de soldagem e corte, calibrando máquinas e indicando consumíveis adequados.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Soldagem",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Auxiliar Técnico em Processos e Ensaios de Soldagem",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Soldagem",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Desenho Técnico",
+    "ch": 50
+   },
+   {
+    "nome": "Fundamentos de Materiais",
+    "ch": 60
+   },
+   {
+    "nome": "Processos de Soldagem I",
+    "ch": 80
+   },
+   {
+    "nome": "Segurança do Trabalho",
+    "ch": 70
+   },
+   {
+    "nome": "Eletricidade Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Máquinas e Elementos",
+    "ch": 60
+   },
+   {
+    "nome": "Ensaios de Materiais",
+    "ch": 50
+   },
+   {
+    "nome": "Metrologia",
+    "ch": 60
+   },
+   {
+    "nome": "Processos de Soldagem II",
+    "ch": 100
+   },
+   {
+    "nome": "Usinagem",
+    "ch": 60
+   },
+   {
+    "nome": "Projetos de Soldas",
+    "ch": 80
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 50
+   },
+   {
+    "nome": "Normas de Soldagem",
+    "ch": 80
+   },
+   {
+    "nome": "Metalurgia Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Resistencia de Materiais",
+    "ch": 80
+   },
+   {
+    "nome": "Processos de Soldagem II",
+    "ch": 100
+   },
+   {
+    "nome": "Tecnologia de Soldagem",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "049",
+  "nome": "Telecomunicações",
+  "eixo": "Informação e Comunicação",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "CBO 3133-15 · Técnico de Telecomunicações - telefonia",
+  "perfil": "Habilitado(a) a projetar, instalar e manter sistemas de telecomunicações. Desenvolve competências para: participar da elaboração de projetos de telecomunicações; instalar, testar e realizar manutenções preventivas e corretivas em sistemas de telecomunicações; configurar equipamentos nas áreas de telefonia, transmissão e redes de comunicação; supervisionar tecnicamente processos e serviços de telecomunicações; elaborar documentação técnica e prestar assistência técnica a clientes.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Instalador e Reparador de Redes, Cabos e Equipamentos Telefônicos",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Instalador Reparador de Fibras Óticas",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Telecomunicações",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Informática Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Eletricidade",
+    "ch": 80
+   },
+   {
+    "nome": "Eletrônica Digital",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas Telefônicos",
+    "ch": 80
+   },
+   {
+    "nome": "Comunicação de Dados I",
+    "ch": 80
+   },
+   {
+    "nome": "Sistemas de Difusão",
+    "ch": 60
+   },
+   {
+    "nome": "Transmissão de Ondas Eletromagnéticas",
+    "ch": 70
+   },
+   {
+    "nome": "Fibras Ópticas",
+    "ch": 80
+   },
+   {
+    "nome": "Comunicação de Dados II",
+    "ch": 50
+   },
+   {
+    "nome": "Antenas",
+    "ch": 70
+   },
+   {
+    "nome": "Sistemas de Televisão",
+    "ch": 70
+   },
+   {
+    "nome": "Cabeamento",
+    "ch": 80
+   },
+   {
+    "nome": "Comutação Telefônica",
+    "ch": 80
+   },
+   {
+    "nome": "Telefonia Móvel",
+    "ch": 80
+   },
+   {
+    "nome": "Controle de indicadores Operacionais",
+    "ch": 80
+   },
+   {
+    "nome": "Telefonia Voip",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "050",
+  "nome": "Tradução e Interpretação de Libras",
+  "eixo": "Desenvolvimento Educacional e Social",
+  "cargaHoraria": 1200,
+  "cargaHorariaTexto": "1.200 h",
+  "cbo": "Ocupação conforme o Catálogo Nacional de Cursos Técnicos (CNCT)",
+  "perfil": "Habilitado(a) a atuar na intermediação da comunicação entre surdos e ouvintes. Desenvolve competências para: realizar interpretação simultânea e consecutiva entre a Língua Brasileira de Sinais e a Língua Portuguesa, com fluência e coerência; realizar tradução intralingual, interlingual e intersemiótica entre Libras e Língua Portuguesa; adaptar publicações em português escrito para vídeos em Libras e vice-versa.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Comunicação em Libras",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Interpretação em Libras",
+    "ch": 400
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Tradução e Interpretação de Libras",
+    "ch": 400
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Comunicação e Expressão",
+    "ch": 80
+   },
+   {
+    "nome": "Informática",
+    "ch": 80
+   },
+   {
+    "nome": "Expressões e Frases em LIBRAS",
+    "ch": 80
+   },
+   {
+    "nome": "Sujeito Surdo: Diferença, Cultura e Identidade",
+    "ch": 80
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 80
+   },
+   {
+    "nome": "Educação Especial e Educação Inclusiva",
+    "ch": 60
+   },
+   {
+    "nome": "Prática da leitura, Interpretação e Produção de Textos",
+    "ch": 70
+   },
+   {
+    "nome": "Compreensão e Pontos Essenciais em LIBRAS",
+    "ch": 80
+   },
+   {
+    "nome": "Produção Audiovisual Aplicada à Tradução e Interpretação",
+    "ch": 50
+   },
+   {
+    "nome": "Estudos de Tradução e Interpretação",
+    "ch": 70
+   },
+   {
+    "nome": "Tópicos de Linguagem Aplicados à LIBRAS",
+    "ch": 70
+   },
+   {
+    "nome": "Organização de discurso e textos complexos em LIBRAS",
+    "ch": 80
+   },
+   {
+    "nome": "Oficina de Tradução e Interpretação",
+    "ch": 80
+   },
+   {
+    "nome": "Políticas Públicas e Educação de Surdos",
+    "ch": 80
+   },
+   {
+    "nome": "Discussão Técnica e Textos Complexos em LIBRAS",
+    "ch": 80
+   },
+   {
+    "nome": "Desenvolvimento e Aprendizagem",
+    "ch": 80
+   }
+  ]
+ },
+ {
+  "id": "051",
+  "nome": "Transações Imobiliárias",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3546-05 · Corretor de Imóveis",
+  "perfil": "Habilitado(a) a atuar na intermediação e avaliação de negócios imobiliários. Desenvolve competências para: executar atividades de intermediação na compra, venda, permuta e locação de imóveis, sejam terrenos ou edificações; realizar captação, vistoria e demonstração de imóveis; prestar assessoria na identificação de oportunidades de negócios e no processo de transferências, estruturações e registros imobiliários; orientar clientes quanto ao financiamento imobiliário.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar Administrativo em Serviços Imobiliários",
+    "ch": 240
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Operações Imobiliárias",
+    "ch": 270
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Transações Imobiliárias",
+    "ch": 290
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Redação Técnica",
+    "ch": 50
+   },
+   {
+    "nome": "Informática Aplicada",
+    "ch": 40
+   },
+   {
+    "nome": "Psicologia do Trabalho",
+    "ch": 40
+   },
+   {
+    "nome": "Qualidade em Serviços Imobiliários",
+    "ch": 50
+   },
+   {
+    "nome": "Matemática Comercial e Financeira",
+    "ch": 60
+   },
+   {
+    "nome": "Operações com Imóveis",
+    "ch": 70
+   },
+   {
+    "nome": "Projetos da Construção Civil",
+    "ch": 40
+   },
+   {
+    "nome": "Noções Arquitetura e Urbanismo",
+    "ch": 50
+   },
+   {
+    "nome": "Legislação Aplicada a Imóveis",
+    "ch": 60
+   },
+   {
+    "nome": "Contabilidade",
+    "ch": 50
+   },
+   {
+    "nome": "Técnicas de Vendas e Negociações",
+    "ch": 50
+   },
+   {
+    "nome": "Avaliação Imobiliária",
+    "ch": 50
+   },
+   {
+    "nome": "Marketing Imobiliário",
+    "ch": 50
+   },
+   {
+    "nome": "Sistema Habitacional e Financeiro Imobiliário",
+    "ch": 50
+   },
+   {
+    "nome": "Mercado Imobiliário",
+    "ch": 50
+   },
+   {
+    "nome": "Educação Ambiental",
+    "ch": 40
+   }
+  ]
+ },
+ {
+  "id": "052",
+  "nome": "Trânsito",
+  "eixo": "Infraestrutura",
+  "cargaHoraria": 1000,
+  "cargaHorariaTexto": "1.000 h",
+  "cbo": "CBO 3423-05 · Chefe de Serviço de Transporte Rodoviário - passageiros e cargas",
+  "perfil": "Habilitado(a) a atuar na gestão, fiscalização e educação para o trânsito. Desenvolve competências para: realizar procedimentos de gestão, planejamento, fiscalização e operação do trânsito; promover a educação e a segurança do trânsito; organizar a operação do tráfego urbano e o controle da manutenção de equipamentos de tráfego; supervisionar o cumprimento da legislação referente ao trânsito de veículos; realizar pesquisas e tratamentos estatísticos de tráfego.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Legislação e Gestão de Trânsito",
+    "ch": 350
+   },
+   {
+    "area": "II",
+    "nome": "Agente de Educação e Segurança no Trânsito",
+    "ch": 350
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Trânsito",
+    "ch": 300
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Comunicação e Expressão",
+    "ch": 60
+   },
+   {
+    "nome": "Legislação e Trânsito",
+    "ch": 70
+   },
+   {
+    "nome": "Direito Constitucional",
+    "ch": 80
+   },
+   {
+    "nome": "Direito Administrativo",
+    "ch": 80
+   },
+   {
+    "nome": "Gestão Estratégica",
+    "ch": 60
+   },
+   {
+    "nome": "Primeiros Socorros no Trânsito",
+    "ch": 60
+   },
+   {
+    "nome": "Psicologia Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Educação para o Trânsito",
+    "ch": 70
+   },
+   {
+    "nome": "Estatística",
+    "ch": 40
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 60
+   },
+   {
+    "nome": "Noções de Direito Penal",
+    "ch": 60
+   },
+   {
+    "nome": "Direção Defensiva",
+    "ch": 60
+   },
+   {
+    "nome": "Engenharia de Tráfego",
+    "ch": 60
+   },
+   {
+    "nome": "Proteção ao Meio Ambiente",
+    "ch": 60
+   },
+   {
+    "nome": "Sinalização de Trânsito",
+    "ch": 60
+   },
+   {
+    "nome": "Fiscalização de Trânsito",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "053",
+  "nome": "Vendas",
+  "eixo": "Gestão e Negócios",
+  "cargaHoraria": 800,
+  "cargaHorariaTexto": "800 h",
+  "cbo": "CBO 3541-40 · Técnico em Atendimento e Vendas",
+  "perfil": "Habilitado(a) a planejar e executar estratégias comerciais. Desenvolve competências para: identificar produtos e serviços da empresa e os canais de venda adequados a cada especificidade; caracterizar perfis de clientes e coletar informações sobre a concorrência e o mercado; planejar e promover a venda de produtos e serviços, organizando o ambiente de venda; fidelizar clientes por meio de serviços de apoio e atendimento pós-venda; organizar e gerenciar arquivos com informações de clientes.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Vendas e Atendimento ao Cliente",
+    "ch": 300
+   },
+   {
+    "area": "II",
+    "nome": "Assistente Comercial",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Vendas",
+    "ch": 200
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Atendimento ao Cliente",
+    "ch": 60
+   },
+   {
+    "nome": "Direito do Consumidor",
+    "ch": 60
+   },
+   {
+    "nome": "Ambiente de Venda",
+    "ch": 50
+   },
+   {
+    "nome": "Fundamentos de Marketing",
+    "ch": 70
+   },
+   {
+    "nome": "Técnicas de Vendas I",
+    "ch": 60
+   },
+   {
+    "nome": "Técnicas de Vendas II",
+    "ch": 50
+   },
+   {
+    "nome": "Promoção, Eventos e Merchandising",
+    "ch": 60
+   },
+   {
+    "nome": "Ética Profissional",
+    "ch": 40
+   },
+   {
+    "nome": "Noções de E-commerce",
+    "ch": 50
+   },
+   {
+    "nome": "Comportamento do Consumidor",
+    "ch": 50
+   },
+   {
+    "nome": "Formação de Preços",
+    "ch": 50
+   },
+   {
+    "nome": "Técnicas de Vendas III",
+    "ch": 70
+   },
+   {
+    "nome": "Estratégias de Negociação",
+    "ch": 70
+   },
+   {
+    "nome": "Marketing de Atacado e Varejo",
+    "ch": 60
+   }
+  ]
+ },
+ {
+  "id": "054",
+  "nome": "Veterinária",
+  "eixo": "Ambiente e Saúde",
+  "cargaHoraria": 1000,
+  "cargaHorariaTexto": "1.000 h",
+  "cbo": "CBO 5193-05 · Auxiliar de Veterinário",
+  "perfil": "Habilitado(a) a atuar como auxiliar e assistente do Médico-Veterinário. Desenvolve competências para: exercer atividades de apoio, assistência e acompanhamento do trabalho do médico-veterinário; registrar procedimentos especiais e verificar sinais vitais, condições físicas e comportamento dos animais; ministrar medicamentos, vacinas e vermífugos, e realizar curativos prescritos pelo médico-veterinário responsável; auxiliar em primeiros socorros, manobras de parto e cuidados neonatais.",
+  "areas": [
+   {
+    "area": "I",
+    "nome": "Auxiliar de Assistência Veterinária",
+    "ch": 400
+   },
+   {
+    "area": "II",
+    "nome": "Assistente de Clínica Veterinária",
+    "ch": 300
+   },
+   {
+    "area": "III",
+    "nome": "Técnico em Veterinária",
+    "ch": 300
+   }
+  ],
+  "disciplinas": [
+   {
+    "nome": "Anatomia Animal",
+    "ch": 80
+   },
+   {
+    "nome": "Fisiologia Aplicada",
+    "ch": 80
+   },
+   {
+    "nome": "Epidemiologia",
+    "ch": 80
+   },
+   {
+    "nome": "Métodos de Diagnósticos",
+    "ch": 80
+   },
+   {
+    "nome": "Biossegurança",
+    "ch": 80
+   },
+   {
+    "nome": "Nutrição Animal",
+    "ch": 60
+   },
+   {
+    "nome": "Farmacologia Aplicada",
+    "ch": 60
+   },
+   {
+    "nome": "Assistência Médica Veterinária e Ambulatorial",
+    "ch": 80
+   },
+   {
+    "nome": "Vigilância Sanitária e Saúde Pública",
+    "ch": 50
+   },
+   {
+    "nome": "Semiologia",
+    "ch": 50
+   },
+   {
+    "nome": "Terapêutica Veterinária",
+    "ch": 60
+   },
+   {
+    "nome": "Bem-Estar Animal",
+    "ch": 60
+   },
+   {
+    "nome": "Neonatologia Veterinária",
+    "ch": 60
+   },
+   {
+    "nome": "Gerontologia Animal",
+    "ch": 60
+   },
+   {
+    "nome": "Assistência em Anestesiologia e Cirurgia",
+    "ch": 60
+   }
+  ]
+ }
+]

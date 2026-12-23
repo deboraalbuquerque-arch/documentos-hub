@@ -1,9 +1,6 @@
 import JSZip from 'jszip'
 import type { StudentData } from './types'
 
-export const MODEL_ID = 'diploma-ead-unicorp'
-export const MODEL_NAME = 'Diploma EaD Unicorp (3 páginas)'
-const TEMPLATE_URL = '/modelos/diploma-ead-unicorp.docx'
 
 /** Campos que identificam o aluno e o curso: sem eles não há o que conferir. */
 export const CORE_FIELDS: [string, string][] = [
@@ -55,7 +52,6 @@ export function parseDisciplines(raw: string | undefined): Discipline[] {
   })
 }
 
-const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const cap = (s: string) => (s ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : s)
 const dash = (s: string | undefined) => (empty(s) ? '-' : (s as string).trim())
 
@@ -76,56 +72,6 @@ export function templateValues(d: StudentData, emissao: Date): Record<string, st
     DATA_NASCIMENTO: dash(d.DATA_NASCIMENTO), NACIONALIDADE: empty(d.NACIONALIDADE) ? '-' : cap(d.NACIONALIDADE.trim()),
     POLO: dash(d.POLO), CODIGO_VERIFICACAO: dash(d.CODIGO_VERIFICACAO),
   }
-}
-
-let templateCache: ArrayBuffer | null = null
-async function loadTemplate(): Promise<ArrayBuffer> {
-  if (templateCache) return templateCache
-  const res = await fetch(TEMPLATE_URL)
-  if (!res.ok) throw new Error('Não foi possível carregar o modelo do diploma.')
-  templateCache = await res.arrayBuffer()
-  return templateCache
-}
-
-const ROW_RE = /<w:tr[ >](?:(?!<w:tr[ >])[\s\S])*?\{\{DISC_N\}\}[\s\S]*?<\/w:tr>/
-
-function fill(xml: string, vals: Record<string, string>): string {
-  return xml.replace(/\{\{(\w+)\}\}/g, (_, k: string) => esc(vals[k] ?? '-'))
-}
-
-export function diplomaFileName(d: StudentData): string {
-  const nome = (d.NOME ?? 'ALUNO').replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim()
-  return `DIPLOMA - ${nome}.docx`
-}
-
-export async function buildDiploma(d: StudentData, emissao = new Date()): Promise<{ blob: Blob; fileName: string }> {
-  const zip = await JSZip.loadAsync(await loadTemplate())
-  const vals = templateValues(d, emissao)
-
-  const docFile = zip.file('word/document.xml')
-  if (!docFile) throw new Error('Modelo inválido: document.xml não encontrado.')
-  let doc = await docFile.async('string')
-
-  // Tabela de disciplinas: repete a linha-modelo uma vez por disciplina.
-  const m = ROW_RE.exec(doc)
-  if (m) {
-    const discs = parseDisciplines(d.DISCIPLINAS)
-    const rows = (discs.length ? discs : [{ nome: '-', ch: '-', nota: '-' }]).map((x, i) =>
-      m[0].replace('{{DISC_N}}', String(i + 1)).replace('{{DISC_NOME}}', esc(x.nome)).replace('{{DISC_CH}}', x.ch).replace('{{DISC_NOTA}}', x.nota))
-    doc = doc.replace(m[0], rows.join(''))
-  }
-  zip.file('word/document.xml', fill(doc, vals))
-
-  for (const path of Object.keys(zip.files)) {
-    if (/^word\/(header|footer)\d*\.xml$/.test(path)) {
-      zip.file(path, fill(await zip.file(path)!.async('string'), vals))
-    }
-  }
-  const blob = await zip.generateAsync({
-    type: 'blob', compression: 'DEFLATE',
-    mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-  })
-  return { blob, fileName: diplomaFileName(d) }
 }
 
 export function downloadBlob(blob: Blob, fileName: string) {
@@ -150,3 +96,9 @@ export async function buildZip(items: { fileName: string; blob: Blob }[]): Promi
   }
   return zip.generateAsync({ type: 'blob', compression: 'STORE' })
 }
+
+export const fieldLabel = (k: string) =>
+  FIELD_LABEL[k] ?? (k.replace(/_/g, ' ').replace(/^M (\d)/, 'Nota $1').replace(/^./, (c) => c.toUpperCase()))
+
+const LONG = /^(PERFIL|DISCIPLINAS|MODULOS|ATIVIDADES|SINTESE|OBS\d|R\d|DIARIOS|LISTAS_PRESENCA|RELATORIOS_AULA|OUTROS_REGISTROS)$/
+export const isLongField = (k: string) => LONG.test(k)

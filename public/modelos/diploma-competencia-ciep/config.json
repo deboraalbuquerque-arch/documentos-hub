@@ -1,0 +1,161 @@
+{
+  "nome": "Diploma por Competência (CIEP) – Técnico (todos os cursos)",
+  "campos": [
+    "{{NOME}}",
+    "{{FILIACAO}}",
+    "{{DATA_NASCIMENTO_EXTENSO}}",
+    "{{NATURALIDADE}}",
+    "{{RG}}",
+    "{{CPF}}",
+    "{{DATA_CONCLUSAO_EXTENSO}}",
+    "{{CARGA_HORARIA_TOTAL}}",
+    "{{DATA_EMISSAO_EXTENSO}}",
+    "{{MATRICULA}}",
+    "{{DATA_MATRICULA}}",
+    "{{DATA_CONCLUSAO}}",
+    "{{MEDIA_FINAL}}",
+    "{{SITUACAO}}",
+    "{{ANO_ENSINO_MEDIO}}",
+    "{{ESCOLA_ANTERIOR}}",
+    "{{NUMERO_REGISTRO}}",
+    "{{LIVRO}}",
+    "{{FOLHA}}",
+    "{{DATA_REGISTRO}}",
+    "{{CODIGO_SISTEC}}",
+    "{{DATA_NASCIMENTO}}",
+    "{{NACIONALIDADE}}",
+    "{{CODIGO_VERIFICACAO}}",
+    "{{CURSO_TITULO}}",
+    "{{EIXO}}",
+    "{{PERFIL}}",
+    "{{CBO}}"
+  ],
+  "mapping": {
+    "{{NOME}}": {
+      "tipo": "coluna",
+      "valor": "NOME"
+    },
+    "{{FILIACAO}}": {
+      "tipo": "coluna",
+      "valor": "FILIACAO"
+    },
+    "{{DATA_NASCIMENTO_EXTENSO}}": {
+      "tipo": "coluna",
+      "valor": "DATA_NASCIMENTO_EXTENSO"
+    },
+    "{{NATURALIDADE}}": {
+      "tipo": "coluna",
+      "valor": "NATURALIDADE"
+    },
+    "{{RG}}": {
+      "tipo": "coluna",
+      "valor": "RG"
+    },
+    "{{CPF}}": {
+      "tipo": "coluna",
+      "valor": "CPF"
+    },
+    "{{DATA_CONCLUSAO_EXTENSO}}": {
+      "tipo": "coluna",
+      "valor": "DATA_CONCLUSAO_EXTENSO"
+    },
+    "{{CARGA_HORARIA_TOTAL}}": {
+      "tipo": "auto"
+    },
+    "{{DATA_EMISSAO_EXTENSO}}": {
+      "tipo": "coluna",
+      "valor": "DATA_EMISSAO_EXTENSO"
+    },
+    "{{MATRICULA}}": {
+      "tipo": "coluna",
+      "valor": "MATRICULA"
+    },
+    "{{DATA_MATRICULA}}": {
+      "tipo": "coluna",
+      "valor": "DATA_MATRICULA"
+    },
+    "{{DATA_CONCLUSAO}}": {
+      "tipo": "coluna",
+      "valor": "DATA_CONCLUSAO"
+    },
+    "{{MEDIA_FINAL}}": {
+      "tipo": "coluna",
+      "valor": "MEDIA_FINAL"
+    },
+    "{{SITUACAO}}": {
+      "tipo": "coluna",
+      "valor": "SITUACAO"
+    },
+    "{{ANO_ENSINO_MEDIO}}": {
+      "tipo": "coluna",
+      "valor": "ANO_ENSINO_MEDIO"
+    },
+    "{{ESCOLA_ANTERIOR}}": {
+      "tipo": "coluna",
+      "valor": "ESCOLA_ANTERIOR"
+    },
+    "{{NUMERO_REGISTRO}}": {
+      "tipo": "coluna",
+      "valor": "NUMERO_REGISTRO"
+    },
+    "{{LIVRO}}": {
+      "tipo": "coluna",
+      "valor": "LIVRO"
+    },
+    "{{FOLHA}}": {
+      "tipo": "coluna",
+      "valor": "FOLHA"
+    },
+    "{{DATA_REGISTRO}}": {
+      "tipo": "coluna",
+      "valor": "DATA_REGISTRO"
+    },
+    "{{CODIGO_SISTEC}}": {
+      "tipo": "coluna",
+      "valor": "CODIGO_SISTEC"
+    },
+    "{{DATA_NASCIMENTO}}": {
+      "tipo": "coluna",
+      "valor": "DATA_NASCIMENTO"
+    },
+    "{{NACIONALIDADE}}": {
+      "tipo": "coluna",
+      "valor": "NACIONALIDADE"
+    },
+    "{{CODIGO_VERIFICACAO}}": {
+      "tipo": "coluna",
+      "valor": "CODIGO_VERIFICACAO"
+    },
+    "{{CURSO_TITULO}}": {
+      "tipo": "auto"
+    },
+    "{{EIXO}}": {
+      "tipo": "auto"
+    },
+    "{{PERFIL}}": {
+      "tipo": "auto"
+    },
+    "{{CBO}}": {
+      "tipo": "auto"
+    }
+  },
+  "nomeArquivo": "DIPLOMA - {{NOME}}",
+  "catalogo": {
+    "arquivo": "catalogo-cursos.json",
+    "colunaCurso": "CURSO"
+  },
+  "auto": [
+    "{{CURSO_TITULO}}",
+    "{{EIXO}}",
+    "{{PERFIL}}",
+    "{{CBO}}",
+    "{{CARGA_HORARIA_TOTAL}}"
+  ],
+  "requer": [
+    "CURSO"
+  ],
+  "exceto": [
+    "DISCIPLINAS",
+    "ESPECIALIZACAO"
+  ]
+}
